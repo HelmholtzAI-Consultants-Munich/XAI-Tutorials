@@ -6,7 +6,7 @@ While these metrics provide a useful summary of predictive performance, they rar
 in real-world applications. Explainable AI complements these metrics by helping us understand *why* a model makes 
 its predictions and whether those predictions can be trusted.
 
-.. figure:: ../_figures/xai_importance.png
+.. figure:: ../_figures/xai_importance.svg
     :width: 800
 
 To Mitigate Ethical Issues
