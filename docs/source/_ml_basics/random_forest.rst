@@ -9,7 +9,7 @@ The goal is to create a model that predicts the value of a target variable by le
 A decision tree can be represented by a tree graph with one root node that contains the whole input data set, many internal nodes that represent 
 the splitting points on the predictor variables X and terminal nodes that are not further split and contain a subgroup of Y belonging to a certain class as shown in the figure below.
 
-.. figure:: ../_figures/decision_tree.png
+.. figure:: ../_figures/rf_decision_tree.png
     :width: 300
 
     **Example of a classification tree:** Classification of a response variable into two classes (red and yellow) in the two-dimensional input feature space with a classification tree. 
@@ -30,7 +30,7 @@ The constructed decision tree can then be used to predict the class of a new uns
 depending on its value of the predictor variable that was used at that split, repeat until a terminal node is reached. 
 For each new observation that falls into a certain terminal node we will make the same prediction, which is the majority class of the response values y in that terminal node.
 
-.. figure:: ../_figures/decision_tree_predictions.png
+.. figure:: ../_figures/rf_decision_tree_predictions.png
     :width: 300
 
 Decision trees are very sensitive to changes in the input data and are prone to overfitting when constructing trees that are too complex. 
@@ -53,7 +53,7 @@ The OOB error is an unbiased estimate of the validation error because it is calc
 To calculate the OOB error, the majority vote of the predictions for a training observation over all decision trees, in which the observation was part of the OOB data, is calculated. 
 The fraction of OOB observations that were classified incorrectly is then the OOB error. It was shown that OOB error estimates are nearly identical to k-fold cross-validation estimates.
 
-.. figure:: ../_figures/bagging.png
+.. figure:: ../_figures/rf_bagging.png
     :width: 800
 
 The benefits of Bagging, i.e. variance reduction, are limited by the amount of correlation between predictor models. 
@@ -76,7 +76,7 @@ as candidates for splitting. The class of a new unseen observation x is then pre
 By averaging the predictions over a large ensemble of high variance but low correlation and low bias decision trees, RF is able to improve the variance reduction of Bagging 
 and efficiently reduce both components - bias and variance - of the generalization error. 
 
-.. figure:: ../_figures/random_forest.png
+.. figure:: ../_figures/rf_random_forest.png
     :width: 800
 
 A RF model has several hyperparameters that have to be tuned during the training process. 
