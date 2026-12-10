@@ -1,0 +1,383 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1693" height="741" viewBox="0 0 1693 741" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>KernelSHAP overview</title>
+<rect id="background" width="1693" height="741" fill="#ffffff"/>
+<g id="panel1" inkscape:label="1 Original data and background">
+<rect x="15" y="12" width="225" height="716" rx="14" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<circle cx="43" cy="43" r="16.5" fill="#1a1a1a"/>
+<text x="43" y="50" font-size="20" font-weight="700" text-anchor="middle" fill="#fff" >1</text>
+<text x="130" y="48" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >Original data</text>
+<text x="130" y="76" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >and background</text>
+<text x="47" y="113.0" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >We want to explain the</text>
+<text x="47" y="135.5" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >prediction for one</text>
+<text x="47" y="158.0" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >instance <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan>.</text>
+<text x="133" y="188" font-size="15.5" font-weight="700" text-anchor="middle" fill="#222222" >Instance to explain (<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan>)</text>
+<rect x="26" y="200" width="202" height="66" rx="0" fill="#fff" stroke="#333333" stroke-width="1.3"/>
+<line x1="26" y1="233" x2="228" y2="233" stroke="#333333" stroke-width="1.3"/>
+<line x1="66.4" y1="200" x2="66.4" y2="266" stroke="#333333" stroke-width="1.3"/>
+<line x1="106.8" y1="200" x2="106.8" y2="266" stroke="#333333" stroke-width="1.3"/>
+<line x1="147.2" y1="200" x2="147.2" y2="266" stroke="#333333" stroke-width="1.3"/>
+<line x1="187.6" y1="200" x2="187.6" y2="266" stroke="#333333" stroke-width="1.3"/>
+<text x="46.2" y="223" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >A</text>
+<text x="46.2" y="256" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan></tspan></text>
+<text x="86.6" y="223" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >B</text>
+<text x="86.6" y="256" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan></tspan></text>
+<text x="127.0" y="223" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >C</text>
+<text x="127.0" y="256" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan></tspan></text>
+<text x="167.39999999999998" y="223" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<text x="167.39999999999998" y="256" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<text x="207.8" y="223" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >M</text>
+<text x="207.8" y="256" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">M</tspan></tspan></text>
+<text x="130" y="311" font-size="15.5" font-weight="700" text-anchor="middle" fill="#222222" >Background data</text>
+<text x="47" y="338" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >Used to fill in missing</text>
+<text x="47" y="360" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >features when creating</text>
+<text x="47" y="382" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >masked inputs.</text>
+<rect x="26" y="396" width="202" height="167" rx="0" fill="#fff" stroke="#333333" stroke-width="1.3"/>
+<line x1="26" y1="430" x2="228" y2="430" stroke="#333333" stroke-width="1.3"/>
+<line x1="26" y1="463" x2="228" y2="463" stroke="#333333" stroke-width="1.3"/>
+<line x1="26" y1="496" x2="228" y2="496" stroke="#333333" stroke-width="1.3"/>
+<line x1="26" y1="529" x2="228" y2="529" stroke="#333333" stroke-width="1.3"/>
+<line x1="66.4" y1="396" x2="66.4" y2="563" stroke="#333333" stroke-width="1.3"/>
+<line x1="106.8" y1="396" x2="106.8" y2="563" stroke="#333333" stroke-width="1.3"/>
+<line x1="147.2" y1="396" x2="147.2" y2="563" stroke="#333333" stroke-width="1.3"/>
+<line x1="187.6" y1="396" x2="187.6" y2="563" stroke="#333333" stroke-width="1.3"/>
+<text x="46.2" y="419" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >A</text>
+<text x="86.6" y="419" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >B</text>
+<text x="127.0" y="419" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >C</text>
+<text x="167.39999999999998" y="419" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<text x="207.8" y="419" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >M</text>
+<text x="46.2" y="452" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super">1</tspan><tspan font-size="70%" baseline-shift="sub" dx="-4.5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan></tspan></text>
+<text x="86.6" y="452" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super">1</tspan><tspan font-size="70%" baseline-shift="sub" dx="-4.5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan></tspan></text>
+<text x="127.0" y="452" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super">1</tspan><tspan font-size="70%" baseline-shift="sub" dx="-4.5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan></tspan></text>
+<text x="167.39999999999998" y="452" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<text x="207.8" y="452" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super">1</tspan><tspan font-size="70%" baseline-shift="sub" dx="-4.5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">M</tspan></tspan></text>
+<text x="46.2" y="485" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super">2</tspan><tspan font-size="70%" baseline-shift="sub" dx="-4.5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan></tspan></text>
+<text x="86.6" y="485" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super">2</tspan><tspan font-size="70%" baseline-shift="sub" dx="-4.5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan></tspan></text>
+<text x="127.0" y="485" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super">2</tspan><tspan font-size="70%" baseline-shift="sub" dx="-4.5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan></tspan></text>
+<text x="167.39999999999998" y="485" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<text x="207.8" y="485" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super">2</tspan><tspan font-size="70%" baseline-shift="sub" dx="-4.5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">M</tspan></tspan></text>
+<text x="46.2" y="518" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8942;</text>
+<text x="86.6" y="518" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8942;</text>
+<text x="127.0" y="518" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8942;</text>
+<text x="167.39999999999998" y="518" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8942;</text>
+<text x="207.8" y="518" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8942;</text>
+<text x="46.2" y="552" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">N</tspan></tspan><tspan font-size="70%" baseline-shift="sub" dx="-5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan></tspan></text>
+<text x="86.6" y="552" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">N</tspan></tspan><tspan font-size="70%" baseline-shift="sub" dx="-5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan></tspan></text>
+<text x="127.0" y="552" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">N</tspan></tspan><tspan font-size="70%" baseline-shift="sub" dx="-5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan></tspan></text>
+<text x="167.39999999999998" y="552" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<text x="207.8" y="552" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">N</tspan></tspan><tspan font-size="70%" baseline-shift="sub" dx="-5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">M</tspan></tspan></text>
+<g id="people" inkscape:label="people icons">
+<circle cx="72" cy="604.0" r="9.0" fill="#6e6e6e"/>
+<path d="M55.0 641.0 v-14.3 q0 -11.7 10.2 -11.7 h13.6 q10.2 0 10.2 11.7 v14.3 z" fill="#6e6e6e"/>
+<circle cx="140" cy="607.0" r="9.0" fill="#6e6e6e"/>
+<path d="M123.0 644.0 v-14.3 q0 -11.7 10.2 -11.7 h13.6 q10.2 0 10.2 11.7 v14.3 z" fill="#6e6e6e"/>
+<circle cx="170" cy="617.65" r="7.6" fill="#7a7a7a"/>
+<path d="M155.6 649.4 v-12.2 q0 -9.9 8.7 -9.9 h11.6 q8.7 0 8.7 9.9 v12.2 z" fill="#7a7a7a"/>
+<circle cx="108" cy="587.0" r="9.0" fill="#909090"/>
+<path d="M91.0 624.0 v-14.3 q0 -11.7 10.2 -11.7 h13.6 q10.2 0 10.2 11.7 v14.3 z" fill="#909090"/>
+<circle cx="108" cy="619.2" r="7.2" fill="#c4c4c4"/>
+<path d="M94.4 649.2 v-11.4 q0 -9.4 8.2 -9.4 h10.9 q8.2 0 8.2 9.4 v11.4 z" fill="#c4c4c4"/>
+</g>
+<text x="31" y="665" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >Many background samples</text>
+<text x="31" y="687" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >capture the typical data</text>
+<text x="31" y="709" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >distribution.</text>
+</g>
+<g id="panel2" inkscape:label="2 Sample feature coalitions">
+<rect x="265" y="12" width="225" height="716" rx="14" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<circle cx="293" cy="43" r="16.5" fill="#1a1a1a"/>
+<text x="293" y="50" font-size="20" font-weight="700" text-anchor="middle" fill="#fff" >2</text>
+<text x="385" y="48" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >Sample feature</text>
+<text x="385" y="76" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >coalitions</text>
+<text x="377" y="113.0" font-size="16" font-weight="400" text-anchor="middle" fill="#222222" >We sample a set of</text>
+<text x="377" y="135.5" font-size="16" font-weight="400" text-anchor="middle" fill="#222222" >coalitions instead</text>
+<text x="377" y="158.0" font-size="16" font-weight="400" text-anchor="middle" fill="#222222" >of using all 2<tspan font-size="70%" baseline-shift="super"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">M</tspan></tspan> possibilities.</text>
+<text x="377" y="211" font-size="15.5" font-weight="600" text-anchor="middle" fill="#222222" >Coalitions as binary masks</text>
+<text x="377" y="233" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >(example with 3 features</text>
+<text x="377" y="255" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A, B, C</tspan>)</text>
+<text x="310" y="302" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#8709;</text>
+<rect x="361" y="275" width="103" height="41" rx="0" fill="#fff" stroke="#333333" stroke-width="1.4"/>
+<line x1="395.3333333333333" y1="275" x2="395.3333333333333" y2="316" stroke="#333333" stroke-width="1.4"/>
+<line x1="429.6666666666667" y1="275" x2="429.6666666666667" y2="316" stroke="#333333" stroke-width="1.4"/>
+<text x="378.16666666666663" y="302" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="412.5" y="302" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="446.83333333333337" y="302" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="310" y="347" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan>}</text>
+<rect x="361" y="320" width="103" height="41" rx="0" fill="#fff" stroke="#333333" stroke-width="1.4"/>
+<line x1="395.3333333333333" y1="320" x2="395.3333333333333" y2="361" stroke="#333333" stroke-width="1.4"/>
+<line x1="429.6666666666667" y1="320" x2="429.6666666666667" y2="361" stroke="#333333" stroke-width="1.4"/>
+<text x="378.16666666666663" y="347" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="412.5" y="347" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="446.83333333333337" y="347" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="310" y="393" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan>}</text>
+<rect x="361" y="366" width="103" height="41" rx="0" fill="#fff" stroke="#333333" stroke-width="1.4"/>
+<line x1="395.3333333333333" y1="366" x2="395.3333333333333" y2="407" stroke="#333333" stroke-width="1.4"/>
+<line x1="429.6666666666667" y1="366" x2="429.6666666666667" y2="407" stroke="#333333" stroke-width="1.4"/>
+<text x="378.16666666666663" y="393" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="412.5" y="393" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="446.83333333333337" y="393" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="310" y="438" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan>, <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan>}</text>
+<rect x="361" y="411" width="103" height="41" rx="0" fill="#fff" stroke="#333333" stroke-width="1.4"/>
+<line x1="395.3333333333333" y1="411" x2="395.3333333333333" y2="452" stroke="#333333" stroke-width="1.4"/>
+<line x1="429.6666666666667" y1="411" x2="429.6666666666667" y2="452" stroke="#333333" stroke-width="1.4"/>
+<text x="378.16666666666663" y="438" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="412.5" y="438" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="446.83333333333337" y="438" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="310" y="484" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan>, <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan>}</text>
+<rect x="361" y="457" width="103" height="41" rx="0" fill="#fff" stroke="#333333" stroke-width="1.4"/>
+<line x1="395.3333333333333" y1="457" x2="395.3333333333333" y2="498" stroke="#333333" stroke-width="1.4"/>
+<line x1="429.6666666666667" y1="457" x2="429.6666666666667" y2="498" stroke="#333333" stroke-width="1.4"/>
+<text x="378.16666666666663" y="484" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="412.5" y="484" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="446.83333333333337" y="484" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="310" y="529" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan>, <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan>, <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan>}</text>
+<rect x="361" y="502" width="103" height="41" rx="0" fill="#fff" stroke="#333333" stroke-width="1.4"/>
+<line x1="395.3333333333333" y1="502" x2="395.3333333333333" y2="543" stroke="#333333" stroke-width="1.4"/>
+<line x1="429.6666666666667" y1="502" x2="429.6666666666667" y2="543" stroke="#333333" stroke-width="1.4"/>
+<text x="378.16666666666663" y="529" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="412.5" y="529" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="446.83333333333337" y="529" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="378" y="568" font-size="16" font-weight="400" text-anchor="middle" fill="#222222" >&#8942;</text>
+<text x="287" y="639" font-size="14.5" font-weight="400" text-anchor="start" fill="#222222" >1 = feature present</text>
+<text x="287" y="661" font-size="14.5" font-weight="400" text-anchor="start" fill="#222222" >0 = feature missing</text>
+</g>
+<g id="panel3" inkscape:label="3 Create masked inputs and evaluate model">
+<rect x="499" y="12" width="288" height="716" rx="14" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<circle cx="527" cy="43" r="16.5" fill="#1a1a1a"/>
+<text x="527" y="50" font-size="20" font-weight="700" text-anchor="middle" fill="#fff" >3</text>
+<text x="645" y="48" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >Create masked inputs</text>
+<text x="645" y="76" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >and evaluate model</text>
+<text x="536" y="113.0" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >For each coalition, we create</text>
+<text x="536" y="135.5" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >a masked version of <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan>, evaluate</text>
+<text x="536" y="158.0" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >the model, and obtain the</text>
+<text x="536" y="180.5" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >coalition value <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">S</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan>.</text>
+<text x="645" y="218" font-size="15.5" font-weight="600" text-anchor="middle" fill="#222222" >Example: coalition {<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A, B</tspan>}</text>
+<rect x="571" y="232" width="130" height="28" rx="0" fill="#fff" stroke="#333333" stroke-width="1.4"/>
+<line x1="614.3333333333334" y1="232" x2="614.3333333333334" y2="260" stroke="#333333" stroke-width="1.4"/>
+<line x1="657.6666666666666" y1="232" x2="657.6666666666666" y2="260" stroke="#333333" stroke-width="1.4"/>
+<text x="592.6666666666667" y="252" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="636.0" y="252" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="679.3333333333333" y="252" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="525" y="291" font-size="15.5" font-weight="400" text-anchor="start" fill="#222222" >Create masked input:</text>
+<text x="525" y="313" font-size="15.5" font-weight="400" text-anchor="start" fill="#222222" >keep <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A, B</tspan> from <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan>;</text>
+<text x="525" y="335" font-size="15.5" font-weight="400" text-anchor="start" fill="#222222" >fill in missing <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan> with</text>
+<text x="525" y="357" font-size="15.5" font-weight="400" text-anchor="start" fill="#222222" >background data.</text>
+<rect x="519" y="378" width="222" height="65" rx="0" fill="#fff" stroke="#333333" stroke-width="1.3"/>
+<line x1="519" y1="410" x2="741" y2="410" stroke="#333333" stroke-width="1.3"/>
+<line x1="563.4" y1="378" x2="563.4" y2="443" stroke="#333333" stroke-width="1.3"/>
+<line x1="607.8" y1="378" x2="607.8" y2="443" stroke="#333333" stroke-width="1.3"/>
+<line x1="652.2" y1="378" x2="652.2" y2="443" stroke="#333333" stroke-width="1.3"/>
+<line x1="696.6" y1="378" x2="696.6" y2="443" stroke="#333333" stroke-width="1.3"/>
+<text x="541.2" y="400" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >A</text>
+<text x="541.2" y="433" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan></tspan></text>
+<text x="585.5999999999999" y="400" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >B</text>
+<text x="585.5999999999999" y="433" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan></tspan></text>
+<text x="630.0" y="400" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >C</text>
+<text x="630.0" y="433" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">k</tspan></tspan><tspan font-size="70%" baseline-shift="sub" dx="-5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan></tspan></text>
+<text x="674.4000000000001" y="400" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<text x="674.4000000000001" y="433" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<text x="718.8" y="400" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >M</text>
+<text x="718.8" y="433" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">k</tspan></tspan><tspan font-size="70%" baseline-shift="sub" dx="-5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">M</tspan></tspan></text>
+<line x1="577" y1="449" x2="577" y2="474" stroke="#333333" stroke-width="1.5"/>
+<path d="M572 473 L577 482 L582 473 z" fill="#333333"/>
+<rect x="514" y="484" width="136" height="55" rx="9" fill="#fff" stroke="#333333" stroke-width="1.4"/>
+<text x="582" y="508" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Black-box model</text>
+<text x="582" y="530" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">f</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(&#183;)</tspan></text>
+<line x1="577" y1="541" x2="577" y2="566" stroke="#333333" stroke-width="1.5"/>
+<path d="M572 565 L577 574 L582 565 z" fill="#333333"/>
+<rect x="514" y="576" width="136" height="90" rx="9" fill="#fff" stroke="#333333" stroke-width="1.4"/>
+<text x="582" y="602" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >Coalition value</text>
+<text x="582" y="627" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan>{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A, B</tspan>}<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+<text x="582" y="651" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >(model output)</text>
+<path d="M662 518 C668 518 668 522 668 530 L668 566 C668 574 671 578 675 578 C671 578 668 582 668 590 L668 626 C668 634 668 638 662 638" fill="none" stroke="#333333" stroke-width="1.3"/>
+<text x="682" y="526" font-size="14.5" font-weight="400" text-anchor="start" fill="#222222" >Repeat for all</text>
+<text x="682" y="555" font-size="14.5" font-weight="400" text-anchor="start" fill="#222222" >sampled</text>
+<text x="682" y="577" font-size="14.5" font-weight="400" text-anchor="start" fill="#222222" >coalitions</text>
+<text x="682" y="599" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >(using background</text>
+<text x="682" y="619" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >data for missing</text>
+<text x="682" y="639" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >features).</text>
+<text x="514" y="685" font-size="13" font-weight="600" text-anchor="start" fill="#222222" >Average over all background rows <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">k</tspan> = 1&#8230;<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">N</tspan>:</text>
+<text x="514" y="703" font-size="14" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">S</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif"> = </tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(1/</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">N</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif"> &#931;</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">k</tspan></tspan> <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">f</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">S</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">, </tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="super"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">k</tspan></tspan><tspan font-size="70%" baseline-shift="sub" dx="-5"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#8722;</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">S</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+<text x="514" y="720" font-size="11.5" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#8722;</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">S</tspan> = features not in <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">S</tspan> (filled from background row <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">k</tspan>)</text>
+</g>
+<g id="panel4" inkscape:label="4 Build dataset with coalition values and kernel weights">
+<rect x="807" y="12" width="346" height="716" rx="14" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<circle cx="836" cy="43" r="16.5" fill="#1a1a1a"/>
+<text x="836" y="50" font-size="20" font-weight="700" text-anchor="middle" fill="#fff" >4</text>
+<text x="985" y="48" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >Build dataset with coalition</text>
+<text x="985" y="76" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >values and kernel weights</text>
+<text x="980" y="122" font-size="16" font-weight="400" text-anchor="middle" fill="#222222" >Each coalition becomes one row with</text>
+<text x="980" y="145" font-size="16" font-weight="400" text-anchor="middle" fill="#222222" >its value and SHAP kernel weight.</text>
+<text x="987" y="204" font-size="15.5" font-weight="600" text-anchor="middle" fill="#222222" >Example dataset for regression</text>
+<text x="987" y="226" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >(<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A, B, C</tspan>)</text>
+<rect x="820" y="237" width="321" height="50" rx="0" fill="#f1f1f1" stroke="#333333" stroke-width="0"/>
+<rect x="820" y="237" width="321" height="326" rx="0" fill="none" stroke="#333333" stroke-width="1.3"/>
+<line x1="820" y1="287" x2="1141" y2="287" stroke="#333333" stroke-width="1.3"/>
+<line x1="820" y1="336" x2="1141" y2="336" stroke="#333333" stroke-width="1.3"/>
+<line x1="820" y1="375" x2="1141" y2="375" stroke="#333333" stroke-width="1.3"/>
+<line x1="820" y1="413" x2="1141" y2="413" stroke="#333333" stroke-width="1.3"/>
+<line x1="820" y1="451" x2="1141" y2="451" stroke="#333333" stroke-width="1.3"/>
+<line x1="820" y1="489" x2="1141" y2="489" stroke="#333333" stroke-width="1.3"/>
+<line x1="820" y1="531" x2="1141" y2="531" stroke="#333333" stroke-width="1.3"/>
+<line x1="852" y1="237" x2="852" y2="563" stroke="#333333" stroke-width="1.3"/>
+<line x1="884" y1="237" x2="884" y2="563" stroke="#333333" stroke-width="1.3"/>
+<line x1="924" y1="237" x2="924" y2="563" stroke="#333333" stroke-width="1.3"/>
+<line x1="996" y1="237" x2="996" y2="563" stroke="#333333" stroke-width="1.3"/>
+<line x1="1074" y1="237" x2="1074" y2="563" stroke="#333333" stroke-width="1.3"/>
+<text x="836.0" y="268" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">z</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan></tspan></text>
+<text x="868.0" y="268" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">z</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan></tspan></text>
+<text x="904.0" y="268" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">z</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan></tspan></text>
+<text x="960.0" y="267" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >Coalition <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">S</tspan></text>
+<text x="1035.0" y="259" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">S</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+<text x="1035.0" y="277" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >(model output)</text>
+<text x="1107.5" y="259" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Weight</text>
+<text x="1107.5" y="277" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#960;(</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">S</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+<text x="836.0" y="316.5" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="868.0" y="316.5" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="904.0" y="316.5" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="960.0" y="316.5" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#8709;</text>
+<text x="1035.0" y="309.5" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan>&#8709;<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+<text x="1035.0" y="328.5" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >(baseline)</text>
+<text x="1107.5" y="309.5" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >special</text>
+<text x="1107.5" y="326.5" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >case</text>
+<text x="836.0" y="360.5" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="868.0" y="360.5" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="904.0" y="360.5" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="960.0" y="360.5" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan>}</text>
+<text x="1035.0" y="360.5" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan>{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan>}<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+<text x="1107.5" y="360.5" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#960;({</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">})</tspan></text>
+<text x="836.0" y="399.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="868.0" y="399.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="904.0" y="399.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="960.0" y="399.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan>}</text>
+<text x="1035.0" y="399.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan>{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan>}<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+<text x="1107.5" y="399.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#960;({</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">})</tspan></text>
+<text x="836.0" y="437.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="868.0" y="437.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="904.0" y="437.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="960.0" y="437.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A, B</tspan>}</text>
+<text x="1035.0" y="437.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan>{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A, B</tspan>}<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+<text x="1107.5" y="437.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#960;({</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A, B</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">})</tspan></text>
+<text x="836.0" y="475.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="868.0" y="475.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="904.0" y="475.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="960.0" y="475.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B, C</tspan>}</text>
+<text x="1035.0" y="475.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan>{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B, C</tspan>}<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+<text x="1107.5" y="475.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#960;({</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B, C</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">})</tspan></text>
+<text x="836.0" y="515.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="868.0" y="515.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="904.0" y="515.0" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="960.0" y="515.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A, B, C</tspan>}</text>
+<text x="1035.0" y="508.0" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan>{<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A, B, C</tspan>}<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+<text x="1035.0" y="527.0" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >(prediction)</text>
+<text x="1107.5" y="508.0" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >special</text>
+<text x="1107.5" y="525.0" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >case</text>
+<text x="836.0" y="552.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >&#8942;</text>
+<text x="868.0" y="552.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >&#8942;</text>
+<text x="904.0" y="552.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >&#8942;</text>
+<text x="960.0" y="552.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<text x="1035.0" y="552.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<text x="1107.5" y="552.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<rect x="808" y="590" width="257" height="120" rx="9" fill="#ececec" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="821" y="612" font-size="14.5" font-weight="600" text-anchor="start" fill="#222222" >Kernel weights give:</text>
+<text x="821" y="636.0" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >&#8226; higher weight to very small and very</text>
+<text x="821" y="656.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >   large coalitions</text>
+<text x="821" y="676.0" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >&#8226; lower weight to medium-sized</text>
+<text x="821" y="696.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >   coalitions</text>
+<rect x="1078" y="593.0" width="24" height="23.6" rx="0" fill="#6b6b6b" stroke="#bbbbbb" stroke-width="0.8"/>
+<rect x="1078" y="616.6" width="24" height="23.6" rx="0" fill="#999999" stroke="#bbbbbb" stroke-width="0.8"/>
+<rect x="1078" y="640.2" width="24" height="23.6" rx="0" fill="#cdcdcd" stroke="#bbbbbb" stroke-width="0.8"/>
+<rect x="1078" y="663.8" width="24" height="23.6" rx="0" fill="#efefef" stroke="#bbbbbb" stroke-width="0.8"/>
+<rect x="1078" y="687.4" width="24" height="23.6" rx="0" fill="#b0b0b0" stroke="#bbbbbb" stroke-width="0.8"/>
+<text x="1111" y="598" font-size="12.5" font-weight="400" text-anchor="start" fill="#222222" >High</text>
+<text x="1111" y="613" font-size="12.5" font-weight="400" text-anchor="start" fill="#222222" >weight</text>
+<text x="1111" y="692" font-size="12.5" font-weight="400" text-anchor="start" fill="#222222" >Low</text>
+<text x="1111" y="707" font-size="12.5" font-weight="400" text-anchor="start" fill="#222222" >weight</text>
+</g>
+<g id="panel5" inkscape:label="5 Fit weighted additive linear model">
+<rect x="1173" y="12" width="253" height="716" rx="14" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<circle cx="1201" cy="43" r="16.5" fill="#1a1a1a"/>
+<text x="1201" y="50" font-size="20" font-weight="700" text-anchor="middle" fill="#fff" >5</text>
+<text x="1319" y="48" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >Fit weighted additive</text>
+<text x="1319" y="76" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >linear model</text>
+<text x="1319" y="104" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >(kernel regression)</text>
+<text x="1196" y="139" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >We fit a simple additive model</text>
+<text x="1196" y="162" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >to predict the coalition value</text>
+<text x="1196" y="185" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >from the mask using the</text>
+<text x="1196" y="208" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >kernel weights.</text>
+<rect x="1187" y="233" width="224" height="229" rx="10" fill="#ececec" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="1289" y="256" font-size="14.5" font-weight="700" text-anchor="middle" fill="#222222" >Additive model</text>
+<text x="1202" y="291" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >Predict value from mask:</text>
+<text x="1196" y="332" font-size="12.5" font-weight="400" text-anchor="start" fill="#222222" >Baseline</text>
+<line x1="1216" y1="338" x2="1216" y2="352" stroke="#333333" stroke-width="1.0"/>
+<rect x="1210" y="358" width="12" height="20" rx="0" fill="#6e6e6e" stroke="#555555" stroke-width="1"/>
+<text x="1248" y="373" font-size="16" font-weight="400" text-anchor="middle" fill="#222222" >+</text>
+<text x="1277" y="322" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >A</text>
+<rect x="1267" y="340" width="21" height="58" rx="0" fill="#fff" stroke="#333333" stroke-width="1.2"/>
+<text x="1277" y="374" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">z</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan></tspan></text>
+<text x="1314" y="322" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >B</text>
+<rect x="1304" y="340" width="21" height="58" rx="0" fill="#fff" stroke="#333333" stroke-width="1.2"/>
+<text x="1314" y="374" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">z</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan></tspan></text>
+<text x="1351" y="322" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >C</text>
+<rect x="1341" y="340" width="21" height="58" rx="0" fill="#fff" stroke="#333333" stroke-width="1.2"/>
+<text x="1351" y="374" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">z</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan></tspan></text>
+<text x="1296" y="372" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >+</text>
+<text x="1333" y="372" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >+</text>
+<text x="1378" y="330" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >+ &#8230;</text>
+<text x="1214" y="436" font-size="18" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic" font-size="125%">&#966;</tspan><tspan font-size="70%" baseline-shift="sub">0</tspan></text>
+<text x="1276" y="436" font-size="18" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic" font-size="125%">&#966;</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan></tspan></text>
+<text x="1315" y="436" font-size="18" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic" font-size="125%">&#966;</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan></tspan></text>
+<text x="1353" y="436" font-size="18" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic" font-size="125%">&#966;</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan></tspan></text>
+<text x="1196" y="500.0" font-size="15.5" font-weight="400" text-anchor="start" fill="#222222" >Find coefficients <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic" font-size="125%">&#966;</tspan> that</text>
+<text x="1196" y="522.5" font-size="15.5" font-weight="400" text-anchor="start" fill="#222222" >minimize the weighted</text>
+<text x="1196" y="545.0" font-size="15.5" font-weight="400" text-anchor="start" fill="#222222" >error between predicted</text>
+<text x="1196" y="567.5" font-size="15.5" font-weight="400" text-anchor="start" fill="#222222" >and actual coalition values.</text>
+<text x="1198" y="651" font-size="16" font-weight="600" text-anchor="start" fill="#222222" >Importance of each row</text>
+<text x="1198" y="674" font-size="16" font-weight="600" text-anchor="start" fill="#222222" >= kernel weight <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#960;(</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">S</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+</g>
+<g id="panel6" inkscape:label="6 Coefficients = SHAP values">
+<rect x="1447" y="12" width="226" height="716" rx="14" fill="#fff" stroke="#444" stroke-width="1.6"/>
+<circle cx="1475" cy="43" r="16.5" fill="#1a1a1a"/>
+<text x="1475" y="50" font-size="20" font-weight="700" text-anchor="middle" fill="#fff" >6</text>
+<text x="1567" y="48" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >Coefficients =</text>
+<text x="1567" y="76" font-size="18.5" font-weight="700" text-anchor="middle" fill="#222222" >SHAP values</text>
+<text x="1470" y="118.0" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >The fitted coefficients are</text>
+<text x="1470" y="140.5" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >the estimated SHAP values</text>
+<text x="1470" y="163.0" font-size="16" font-weight="400" text-anchor="start" fill="#222222" >for this instance.</text>
+<rect x="1462" y="188" width="197" height="327" rx="0" fill="#fff" stroke="#333333" stroke-width="1.3"/>
+<line x1="1462" y1="243" x2="1659" y2="243" stroke="#333333" stroke-width="1.3"/>
+<line x1="1462" y1="302" x2="1659" y2="302" stroke="#333333" stroke-width="1.3"/>
+<line x1="1462" y1="361" x2="1659" y2="361" stroke="#333333" stroke-width="1.3"/>
+<line x1="1462" y1="420" x2="1659" y2="420" stroke="#333333" stroke-width="1.3"/>
+<line x1="1462" y1="457" x2="1659" y2="457" stroke="#333333" stroke-width="1.3"/>
+<line x1="1527" y1="188" x2="1527" y2="515" stroke="#333333" stroke-width="1.3"/>
+<text x="1494" y="222.5" font-size="18" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic" font-size="125%">&#966;</tspan><tspan font-size="70%" baseline-shift="sub">0</tspan></text>
+<text x="1542" y="210.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >Baseline</text>
+<text x="1542" y="230.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >(expected value)</text>
+<text x="1494" y="279.5" font-size="18" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic" font-size="125%">&#966;</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">A</tspan></tspan></text>
+<text x="1542" y="267.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >Feature A</text>
+<text x="1542" y="287.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >contribution</text>
+<text x="1494" y="338.5" font-size="18" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic" font-size="125%">&#966;</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">B</tspan></tspan></text>
+<text x="1542" y="326.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >Feature B</text>
+<text x="1542" y="346.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >contribution</text>
+<text x="1494" y="397.5" font-size="18" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic" font-size="125%">&#966;</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">C</tspan></tspan></text>
+<text x="1542" y="385.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >Feature C</text>
+<text x="1542" y="405.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >contribution</text>
+<text x="1494" y="445.5" font-size="18" font-weight="400" text-anchor="middle" fill="#222222" >&#8942;</text>
+<text x="1542" y="444.5" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >&#8230;</text>
+<text x="1494" y="493.0" font-size="18" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic" font-size="125%">&#966;</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">M</tspan></tspan></text>
+<text x="1542" y="481.0" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >Feature M</text>
+<text x="1542" y="501.0" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >contribution</text>
+<rect x="1461" y="537" width="199" height="143" rx="9" fill="#ececec" stroke="#bbbbbb" stroke-width="1.2"/>
+<text x="1475" y="568" font-size="14.5" font-weight="400" text-anchor="start" fill="#222222" >These coefficients explain</text>
+<text x="1475" y="591" font-size="14.5" font-weight="400" text-anchor="start" fill="#222222" >the prediction:</text>
+<text x="1475" y="614" font-size="14.5" font-weight="600" text-anchor="start" fill="#222222" >baseline + sum of</text>
+<text x="1475" y="637" font-size="14.5" font-weight="600" text-anchor="start" fill="#222222" >contributions =</text>
+<text x="1475" y="660" font-size="14.5" font-weight="600" text-anchor="start" fill="#222222" >model prediction for <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan>.</text>
+</g>
+<g id="arrows" inkscape:label="arrows between panels">
+<path d="M243 336.5 h11 v-8 l12 12.5 -12 12.5 v-8 h-11 z" fill="#1a1a1a"/>
+<path d="M478 336.5 h11 v-8 l12 12.5 -12 12.5 v-8 h-11 z" fill="#1a1a1a"/>
+<path d="M790 336.5 h11 v-8 l12 12.5 -12 12.5 v-8 h-11 z" fill="#1a1a1a"/>
+<path d="M1156 336.5 h11 v-8 l12 12.5 -12 12.5 v-8 h-11 z" fill="#1a1a1a"/>
+<path d="M1429 336.5 h11 v-8 l12 12.5 -12 12.5 v-8 h-11 z" fill="#1a1a1a"/>
+</g>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTowMWZhY2ZjOC02ZjRlLTRiMzAtYmJhNS1hMDMzMTIxYmM4NzcAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaCXbOl3rjLDBBkHzglReNuEAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpiOGY3NjBmMy1lMDk5LTQ0YmYtODRjNi03MDc2OTFjZmMwYTBscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo86eUQs6tHe3q5ljQk0G/ngAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggcM082YGPT6LAHOxF6t8M+u5+Eb99dTS1xEDipyEk2ACkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaNVzucmiBow1153uVGWZyY4AAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIGQPcizThmrvuvCQB6at4QE5E0roOg73ABcn8iGCqwouZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0GfwBZmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjAxZmFjZmM4LTZmNGUtNGIzMC1iYmE1LWEwMzMxMjFiYzg3Ny9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOmU0MDNjNzllLWZhZDQtNGJiMy1iMTllLTc4MmQ5Y2IxMzA5YXJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCBwzTzZgY9PosAc7EXq3wz67n4Rv311NLXEQOKnISTYAKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFggI0LMoRiaLuyk2AmfYIfkWjtyr/jrihXFhPnpRdBMcKGiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg4iLS1uncN7QvzWZi3ytqgzY5db8b3kjFaOoDi31e+Bx0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQHjUPOpyIMt4mYEw0MFx04E3SunGP8z/PRcbSfeacVXuRWtuZ2vMDTSTnOFHJaUsbt5h7TH4obM22NdR+Z26xdA=</c2pa:manifest></metadata></svg>

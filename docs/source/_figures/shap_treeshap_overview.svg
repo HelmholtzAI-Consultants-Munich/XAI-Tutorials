@@ -1,0 +1,483 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape" width="1930" height="884" viewBox="0 0 1930 884" font-family="Arial, 'Liberation Sans', Helvetica, sans-serif" xmlns:c2pa="http://c2pa.org/manifest">
+<title>TreeSHAP overview (interventional)</title>
+<rect id="background" width="1930" height="884" fill="#ffffff"/>
+<g id="panel1" inkscape:label="1 Our model and the sample to explain">
+<rect x="15" y="14" width="270" height="832" rx="14" fill="#fff" stroke="#666" stroke-width="1.4"/>
+<circle cx="42" cy="50" r="16.5" fill="#1a1a1a"/>
+<text x="42" y="56.5" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" >1</text>
+<text x="170.0" y="56" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >Our model and</text>
+<text x="170.0" y="82" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >the sample to explain</text>
+<text x="150" y="134" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >A simple decision tree</text>
+<rect x="98.0" y="166.0" width="104" height="36" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="150" y="189.25" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" >Age &lt; 50?</text>
+<rect x="33.0" y="273.0" width="94" height="34" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="80" y="294.9" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >BMI &lt; 25?</text>
+<rect x="153.0" y="273.0" width="124" height="34" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="215" y="294.9" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Income &lt; 50k?</text>
+<line x1="150" y1="202" x2="84.9" y2="268.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M80 273 L82.5 265.6 L87.3 270.4 z" fill="#333333"/>
+<line x1="150" y1="202" x2="210.3" y2="267.8" stroke="#333333" stroke-width="1.2"/>
+<path d="M215 273 L207.8 270.1 L212.8 265.5 z" fill="#333333"/>
+<text x="90" y="238" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Yes</text>
+<text x="212" y="238" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >No</text>
+<line x1="80" y1="307" x2="50.2" y2="365.8" stroke="#333333" stroke-width="1.2"/>
+<path d="M47 372 L47.1 364.2 L53.2 367.3 z" fill="#333333"/>
+<line x1="80" y1="307" x2="109.8" y2="365.8" stroke="#333333" stroke-width="1.2"/>
+<path d="M113 372 L106.8 367.3 L112.9 364.2 z" fill="#333333"/>
+<line x1="215" y1="307" x2="192.5" y2="365.5" stroke="#333333" stroke-width="1.2"/>
+<path d="M190 372 L189.3 364.2 L195.7 366.7 z" fill="#333333"/>
+<line x1="215" y1="307" x2="251.3" y2="366.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M255 372 L248.4 367.8 L254.2 364.3 z" fill="#333333"/>
+<text x="40" y="346" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Yes</text>
+<text x="124" y="346" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >No</text>
+<text x="184" y="346" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Yes</text>
+<text x="266" y="346" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >No</text>
+<rect x="19.0" y="372.0" width="56" height="56" rx="5" fill="#e4e4e4" stroke="#666" stroke-width="1.2"/>
+<text x="47" y="397.76" font-size="16" font-weight="700" text-anchor="middle" fill="#222222" >20</text>
+<text x="47" y="417.92" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 1</text>
+<rect x="85.0" y="372.0" width="56" height="56" rx="5" fill="#b0b0b0" stroke="#666" stroke-width="1.2"/>
+<text x="113" y="397.76" font-size="16" font-weight="700" text-anchor="middle" fill="#222222" >60</text>
+<text x="113" y="417.92" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 2</text>
+<rect x="162.0" y="372.0" width="56" height="56" rx="5" fill="#e4e4e4" stroke="#666" stroke-width="1.2"/>
+<text x="190" y="397.76" font-size="16" font-weight="700" text-anchor="middle" fill="#222222" >40</text>
+<text x="190" y="417.92" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 3</text>
+<rect x="227.0" y="372.0" width="56" height="56" rx="5" fill="#b0b0b0" stroke="#666" stroke-width="1.2"/>
+<text x="255" y="397.76" font-size="16" font-weight="700" text-anchor="middle" fill="#222222" >80</text>
+<text x="255" y="417.92" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 4</text>
+<text x="150" y="494" font-size="14.5" font-weight="700" text-anchor="middle" fill="#222222" >Sample to explain (<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan>)</text>
+<rect x="25" y="508" width="250" height="68" fill="#fff"/>
+<rect x="25" y="508" width="250" height="34" fill="#efefef"/>
+<rect x="25" y="508" width="250" height="68" rx="0" fill="none" stroke="#888" stroke-width="1.1"/>
+<line x1="25" y1="542" x2="275" y2="542" stroke="#888" stroke-width="1.1"/>
+<line x1="87.5" y1="508" x2="87.5" y2="576" stroke="#888" stroke-width="1.1"/>
+<line x1="150" y1="508" x2="150" y2="576" stroke="#888" stroke-width="1.1"/>
+<line x1="212.5" y1="508" x2="212.5" y2="576" stroke="#888" stroke-width="1.1"/>
+<text x="56.25" y="530" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Age</text>
+<text x="56.25" y="564" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >42</text>
+<text x="118.75" y="530" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >BMI</text>
+<text x="118.75" y="564" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >28</text>
+<text x="181.25" y="530" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Income</text>
+<text x="181.25" y="564" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >40k</text>
+<text x="243.75" y="530" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Smoke</text>
+<text x="243.75" y="564" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Yes</text>
+<text x="30" y="624" font-size="14.5" font-weight="700" text-anchor="start" fill="#222222" >Prediction path for <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan>:</text>
+<text x="30" y="656" font-size="16" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Age</tspan> <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&lt; 50?&#160;&#8594;&#160;Yes</tspan></text>
+<text x="30" y="686" font-size="16" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">BMI</tspan> <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&lt; 25?&#160;&#8594;&#160;No</tspan></text>
+<text x="46" y="716" font-size="16" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#8594; Leaf 2 &#8594; prediction = 60</tspan></text>
+<rect x="30" y="756" width="240" height="72" rx="9" fill="#f5f5f5" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="150" y="786" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Smoke is in the data but is</text>
+<text x="150" y="808" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >not used in this tree.</text>
+</g>
+<g id="panel2" inkscape:label="2 Baseline using background data">
+<rect x="319" y="14" width="310" height="832" rx="14" fill="#fff" stroke="#666" stroke-width="1.4"/>
+<circle cx="346" cy="50" r="16.5" fill="#1a1a1a"/>
+<text x="346" y="56.5" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" >2</text>
+<text x="494.0" y="56" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >Baseline (no features known)</text>
+<text x="494.0" y="82" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >using background data</text>
+<text x="474" y="128" font-size="14.5" font-weight="700" text-anchor="middle" fill="#222222" >Background data (2 samples)</text>
+<rect x="333" y="144" width="282" height="124" fill="#fff"/>
+<rect x="333" y="144" width="282" height="36" fill="#efefef"/>
+<rect x="333" y="144" width="28" height="124" fill="#efefef"/>
+<rect x="333" y="144" width="282" height="124" rx="0" fill="none" stroke="#888" stroke-width="1.1"/>
+<line x1="333" y1="180" x2="615" y2="180" stroke="#888" stroke-width="1.1"/>
+<line x1="333" y1="224" x2="615" y2="224" stroke="#888" stroke-width="1.1"/>
+<line x1="361" y1="144" x2="361" y2="268" stroke="#888" stroke-width="1.1"/>
+<line x1="403" y1="144" x2="403" y2="268" stroke="#888" stroke-width="1.1"/>
+<line x1="445" y1="144" x2="445" y2="268" stroke="#888" stroke-width="1.1"/>
+<line x1="497" y1="144" x2="497" y2="268" stroke="#888" stroke-width="1.1"/>
+<line x1="547" y1="144" x2="547" y2="268" stroke="#888" stroke-width="1.1"/>
+<text x="382.0" y="167" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Age</text>
+<text x="424.0" y="167" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >BMI</text>
+<text x="471.0" y="167" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Income</text>
+<text x="522.0" y="167" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Smoke</text>
+<text x="581.0" y="167" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Tree pred.</text>
+<text x="347.0" y="207.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="sub">1</tspan></text>
+<text x="382.0" y="207.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >35</text>
+<text x="424.0" y="207.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >22</text>
+<text x="471.0" y="207.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >70k</text>
+<text x="522.0" y="207.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >No</text>
+<text x="581.0" y="200.0" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >20</text>
+<text x="581.0" y="215.0" font-size="12" font-weight="400" text-anchor="middle" fill="#222222" >(Leaf 1)</text>
+<text x="347.0" y="251.0" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="sub">2</tspan></text>
+<text x="382.0" y="251.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >65</text>
+<text x="424.0" y="251.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >30</text>
+<text x="471.0" y="251.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >60k</text>
+<text x="522.0" y="251.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >Yes</text>
+<text x="581.0" y="244.0" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >80</text>
+<text x="581.0" y="259.0" font-size="12" font-weight="400" text-anchor="middle" fill="#222222" >(Leaf 4)</text>
+<text x="333" y="300" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >With no features from <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan>, we use the</text>
+<text x="333" y="321" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >background samples as they are:</text>
+<text x="395" y="358" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="sub">1</tspan></text>
+<text x="545" y="358" font-size="15" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="sub">2</tspan></text>
+<rect x="346.0" y="375.0" width="98" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="395" y="392.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Age &lt; 50?</text>
+<line x1="395" y1="401" x2="395.0" y2="433.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M395 439 L392.0 433.0 L398.0 433.0 z" fill="#333333"/>
+<text x="403" y="424.0" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >Yes (35)</text>
+<rect x="346.0" y="439.0" width="98" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="395" y="456.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >BMI &lt; 25?</text>
+<line x1="395" y1="465" x2="395.0" y2="497.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M395 503.0 L392.0 497.0 L398.0 497.0 z" fill="#333333"/>
+<text x="403" y="488.0" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >Yes (22)</text>
+<rect x="357.0" y="503.0" width="76" height="46" rx="5" fill="#e4e4e4" stroke="#666" stroke-width="1.2"/>
+<text x="395" y="524.16" font-size="14" font-weight="700" text-anchor="middle" fill="#222222" >20</text>
+<text x="395" y="540.72" font-size="11.5" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 1</text>
+<rect x="496.0" y="375.0" width="98" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="545" y="392.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Age &lt; 50?</text>
+<line x1="545" y1="401" x2="545.0" y2="433.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M545 439 L542.0 433.0 L548.0 433.0 z" fill="#333333"/>
+<text x="553" y="424.0" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >No (65)</text>
+<rect x="489.0" y="439.0" width="112" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="545" y="456.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Income &lt; 50k?</text>
+<line x1="545" y1="465" x2="545.0" y2="497.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M545 503.0 L542.0 497.0 L548.0 497.0 z" fill="#333333"/>
+<text x="553" y="488.0" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >No (60k)</text>
+<rect x="507.0" y="503.0" width="76" height="46" rx="5" fill="#b0b0b0" stroke="#666" stroke-width="1.2"/>
+<text x="545" y="524.16" font-size="14" font-weight="700" text-anchor="middle" fill="#222222" >80</text>
+<text x="545" y="540.72" font-size="11.5" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 4</text>
+<text x="474" y="590" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Baseline (average over background):</text>
+<rect x="345" y="602" width="258" height="40" rx="8" fill="#fff" stroke="#777" stroke-width="1.2"/>
+<text x="474" y="630" font-size="20" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">v</tspan><tspan font-size="70%" baseline-shift="sub"><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan></tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(</tspan>&#8709;<tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan> <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">= (20 + 80) / 2 = 50</tspan></text>
+<text x="474" y="674" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Baseline seen as leaf contributions:</text>
+<rect x="336" y="686" width="66" height="26" rx="3" fill="#e8e8e8" stroke="#888" stroke-width="1.1"/>
+<rect x="336" y="712" width="66" height="58" rx="3" fill="#fff" stroke="#888" stroke-width="1.1"/>
+<text x="369" y="704" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 1</text>
+<text x="369" y="738" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" >10</text>
+<text x="369" y="759" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >(&#189; &#215; 20)</text>
+<rect x="406" y="686" width="66" height="26" rx="3" fill="#e8e8e8" stroke="#888" stroke-width="1.1"/>
+<rect x="406" y="712" width="66" height="58" rx="3" fill="#fff" stroke="#888" stroke-width="1.1"/>
+<text x="439" y="704" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 2</text>
+<text x="439" y="738" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="439" y="759" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >(0 &#215; 60)</text>
+<rect x="476" y="686" width="66" height="26" rx="3" fill="#e8e8e8" stroke="#888" stroke-width="1.1"/>
+<rect x="476" y="712" width="66" height="58" rx="3" fill="#fff" stroke="#888" stroke-width="1.1"/>
+<text x="509" y="704" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 3</text>
+<text x="509" y="738" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="509" y="759" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >(0 &#215; 40)</text>
+<rect x="546" y="686" width="66" height="26" rx="3" fill="#e8e8e8" stroke="#888" stroke-width="1.1"/>
+<rect x="546" y="712" width="66" height="58" rx="3" fill="#fff" stroke="#888" stroke-width="1.1"/>
+<text x="579" y="704" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 4</text>
+<text x="579" y="738" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" >40</text>
+<text x="579" y="759" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >(&#189; &#215; 80)</text>
+<text x="474" y="808" font-size="17" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">Sum = 50&#160;&#160;(the baseline)</tspan></text>
+</g>
+<g id="panel3" inkscape:label="3 How a leaf's contribution changes">
+<rect x="663" y="14" width="360" height="832" rx="14" fill="#fff" stroke="#666" stroke-width="1.4"/>
+<circle cx="690" cy="50" r="16.5" fill="#1a1a1a"/>
+<text x="690" y="56.5" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" >3</text>
+<text x="863.0" y="56" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >How a leaf's contribution</text>
+<text x="863.0" y="82" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >changes as features</text>
+<text x="863.0" y="108" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >become available</text>
+<text x="843" y="150" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >Focus on <tspan font-weight="700">Leaf 2</tspan> (value = 60)</text>
+<rect x="677" y="164" width="332" height="184" fill="#fff"/>
+<rect x="677" y="164" width="332" height="48" fill="#efefef"/>
+<rect x="677" y="164" width="332" height="184" rx="0" fill="none" stroke="#888" stroke-width="1.1"/>
+<line x1="677" y1="212" x2="1009" y2="212" stroke="#888" stroke-width="1.1"/>
+<line x1="677" y1="246" x2="1009" y2="246" stroke="#888" stroke-width="1.1"/>
+<line x1="677" y1="280" x2="1009" y2="280" stroke="#888" stroke-width="1.1"/>
+<line x1="677" y1="314" x2="1009" y2="314" stroke="#888" stroke-width="1.1"/>
+<line x1="797" y1="164" x2="797" y2="348" stroke="#888" stroke-width="1.1"/>
+<line x1="897" y1="164" x2="897" y2="348" stroke="#888" stroke-width="1.1"/>
+<text x="737" y="184" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Available</text>
+<text x="737" y="202" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >features</text>
+<text x="847" y="184" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Prob. reach</text>
+<text x="847" y="202" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 2*</text>
+<text x="953" y="184" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 2</text>
+<text x="953" y="202" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >contribution</text>
+<text x="689" y="234.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >None</text>
+<text x="847" y="234.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="953" y="234.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="689" y="268.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >Age only</text>
+<text x="847" y="268.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >1/2</text>
+<text x="953" y="268.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >30</text>
+<text x="689" y="302.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >BMI only</text>
+<text x="847" y="302.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >1/2</text>
+<text x="953" y="302.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >30</text>
+<text x="689" y="336.0" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >Age and BMI</text>
+<text x="847" y="336.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >1</text>
+<text x="953" y="336.0" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >60</text>
+<text x="677" y="368" font-size="12" font-weight="400" text-anchor="start" fill="#666666" >* share of background samples that end in Leaf 2</text>
+<text x="679" y="398" font-size="14.5" font-weight="700" text-anchor="start" fill="#222222" >Age only (fix <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Age</tspan> = 42)</text>
+<text x="765" y="424" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="sub">1</tspan></text>
+<text x="895" y="424" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="sub">2</tspan></text>
+<rect x="716.0" y="437.0" width="98" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="765" y="454.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Age &lt; 50?</text>
+<line x1="765" y1="463" x2="765.0" y2="485.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M765 491 L762.0 485.0 L768.0 485.0 z" fill="#333333"/>
+<text x="773" y="481.0" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >Yes (<tspan font-weight="700">42</tspan>)</text>
+<rect x="716.0" y="491.0" width="98" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="765" y="508.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >BMI &lt; 25?</text>
+<line x1="765" y1="517" x2="765.0" y2="534.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M765 540.0 L762.0 534.0 L768.0 534.0 z" fill="#333333"/>
+<text x="773" y="532.5" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >Yes (22)</text>
+<rect x="732.0" y="540.0" width="66" height="40" rx="5" fill="#e4e4e4" stroke="#666" stroke-width="1.2"/>
+<text x="765" y="558.4" font-size="14" font-weight="700" text-anchor="middle" fill="#222222" >20</text>
+<text x="765" y="572.8" font-size="11.5" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 1</text>
+<rect x="846.0" y="437.0" width="98" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="895" y="454.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Age &lt; 50?</text>
+<line x1="895" y1="463" x2="895.0" y2="485.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M895 491 L892.0 485.0 L898.0 485.0 z" fill="#333333"/>
+<text x="903" y="481.0" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >Yes (<tspan font-weight="700">42</tspan>)</text>
+<rect x="846.0" y="491.0" width="98" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="895" y="508.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >BMI &lt; 25?</text>
+<line x1="895" y1="517" x2="895.0" y2="534.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M895 540.0 L892.0 534.0 L898.0 534.0 z" fill="#333333"/>
+<text x="903" y="532.5" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >No (30)</text>
+<rect x="862.0" y="540.0" width="66" height="40" rx="5" fill="#b0b0b0" stroke="#666" stroke-width="1.2"/>
+<text x="895" y="558.4" font-size="14" font-weight="700" text-anchor="middle" fill="#222222" >60</text>
+<text x="895" y="572.8" font-size="11.5" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 2</text>
+<line x1="938" y1="560" x2="955.0" y2="560.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M962 560 L955.0 563.4 L955.0 556.6 z" fill="#333333"/>
+<text x="992" y="543" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >1/2</text>
+<text x="992" y="560" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >reach</text>
+<text x="992" y="577" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 2</text>
+<line x1="677" y1="600" x2="1009" y2="600" stroke="#999" stroke-width="1.1" stroke-dasharray="5 4"/>
+<text x="679" y="626" font-size="14.5" font-weight="700" text-anchor="start" fill="#222222" >BMI only (fix <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">BMI</tspan> = 28)</text>
+<text x="765" y="652" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="sub">1</tspan></text>
+<text x="895" y="652" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">b</tspan><tspan font-size="70%" baseline-shift="sub">2</tspan></text>
+<rect x="716.0" y="665.0" width="98" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="765" y="682.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Age &lt; 50?</text>
+<line x1="765" y1="691" x2="765.0" y2="713.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M765 719 L762.0 713.0 L768.0 713.0 z" fill="#333333"/>
+<text x="773" y="709.0" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >Yes (35)</text>
+<rect x="716.0" y="719.0" width="98" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="765" y="736.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >BMI &lt; 25?</text>
+<line x1="765" y1="745" x2="765.0" y2="762.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M765 768.0 L762.0 762.0 L768.0 762.0 z" fill="#333333"/>
+<text x="773" y="760.5" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >No (<tspan font-weight="700">28</tspan>)</text>
+<rect x="732.0" y="768.0" width="66" height="40" rx="5" fill="#b0b0b0" stroke="#666" stroke-width="1.2"/>
+<text x="765" y="786.4" font-size="14" font-weight="700" text-anchor="middle" fill="#222222" >60</text>
+<text x="765" y="800.8" font-size="11.5" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 2</text>
+<rect x="846.0" y="665.0" width="98" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="895" y="682.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Age &lt; 50?</text>
+<line x1="895" y1="691" x2="895.0" y2="713.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M895 719 L892.0 713.0 L898.0 713.0 z" fill="#333333"/>
+<text x="903" y="709.0" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >No (65)</text>
+<rect x="839.0" y="719.0" width="112" height="26" rx="5" fill="#fff" stroke="#666" stroke-width="1.2"/>
+<text x="895" y="736.375" font-size="12.5" font-weight="400" text-anchor="middle" fill="#222222" >Income &lt; 50k?</text>
+<line x1="895" y1="745" x2="895.0" y2="762.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M895 768.0 L892.0 762.0 L898.0 762.0 z" fill="#333333"/>
+<text x="903" y="760.5" font-size="12" font-weight="400" text-anchor="start" fill="#222222" >No (60k)</text>
+<rect x="862.0" y="768.0" width="66" height="40" rx="5" fill="#b0b0b0" stroke="#666" stroke-width="1.2"/>
+<text x="895" y="786.4" font-size="14" font-weight="700" text-anchor="middle" fill="#222222" >80</text>
+<text x="895" y="800.8" font-size="11.5" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 4</text>
+<line x1="938" y1="788" x2="955.0" y2="788.0" stroke="#333333" stroke-width="1.2"/>
+<path d="M962 788 L955.0 791.4 L955.0 784.6 z" fill="#333333"/>
+<text x="992" y="771" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >1/2</text>
+<text x="992" y="788" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >reach</text>
+<text x="992" y="805" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Leaf 2</text>
+<text x="843" y="826" font-size="11.5" font-weight="400" text-anchor="middle" fill="#666666" >Bold: value taken from <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan>;</text>
+<text x="843" y="840" font-size="11.5" font-weight="400" text-anchor="middle" fill="#666666" >all other values from the background sample.</text>
+</g>
+<g id="panel4" inkscape:label="4 From leaf contributions to feature contributions">
+<rect x="1057" y="14" width="270" height="832" rx="14" fill="#fff" stroke="#666" stroke-width="1.4"/>
+<circle cx="1084" cy="50" r="16.5" fill="#1a1a1a"/>
+<text x="1084" y="56.5" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" >4</text>
+<text x="1212.0" y="56" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >From leaf contributions</text>
+<text x="1212.0" y="82" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >to feature contributions</text>
+<text x="1212.0" y="108" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >(Shapley idea)</text>
+<text x="1077" y="152" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >Two path features on the way</text>
+<text x="1077" y="174" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >to Leaf 2: <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Age</tspan> and <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">BMI</tspan>.</text>
+<text x="1077" y="214" font-size="13.5" font-weight="700" text-anchor="start" fill="#222222" >Marginal contributions of <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Age</tspan></text>
+<text x="1077" y="236" font-size="13.5" font-weight="700" text-anchor="start" fill="#222222" >for Leaf 2:</text>
+<text x="1077" y="268" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >&#8226; If <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">BMI</tspan> is absent:</text>
+<text x="1095" y="294" font-size="16" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">0 &#8594; 30&#160;&#160;&#160;(gain = 30)</tspan></text>
+<text x="1077" y="330" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >&#8226; If <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">BMI</tspan> is present:</text>
+<text x="1095" y="356" font-size="16" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">30 &#8594; 60&#160;&#160;&#160;(gain = 30)</tspan></text>
+<rect x="1077" y="380" width="230" height="128" rx="9" fill="#f1f1f1" stroke="#bbb" stroke-width="1.2"/>
+<text x="1192" y="402" font-size="13.5" font-weight="700" text-anchor="middle" fill="#222222" >All possible orders of the</text>
+<text x="1192" y="420" font-size="13.5" font-weight="700" text-anchor="middle" fill="#222222" >path features</text>
+<circle cx="1108" cy="452" r="12" fill="#8a8a8a"/>
+<text x="1108" y="457" font-size="13.5" font-weight="700" text-anchor="middle" fill="#fff" >1</text>
+<text x="1142" y="458" font-size="16" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Age</tspan> <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#8594;</tspan> <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">BMI</tspan></text>
+<circle cx="1108" cy="486" r="12" fill="#8a8a8a"/>
+<text x="1108" y="491" font-size="13.5" font-weight="700" text-anchor="middle" fill="#fff" >2</text>
+<text x="1142" y="492" font-size="16" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">BMI</tspan> <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">&#8594;</tspan> <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Age</tspan></text>
+<path d="M1186.5 518 L1197.5 518 L1192 526 z" fill="#333"/>
+<rect x="1077" y="534" width="230" height="82" rx="9" fill="#f1f1f1" stroke="#bbb" stroke-width="1.2"/>
+<text x="1192" y="558" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >Age is first in one ordering</text>
+<text x="1192" y="579" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >and second in the other.</text>
+<text x="1192" y="600" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >Each context gets weight 1/2.</text>
+<path d="M1186.5 626 L1197.5 626 L1192 634 z" fill="#333"/>
+<rect x="1077" y="642" width="230" height="66" rx="9" fill="#f1f1f1" stroke="#bbb" stroke-width="1.2"/>
+<text x="1192" y="666" font-size="13.5" font-weight="700" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Age</tspan>'s contribution for Leaf 2:</text>
+<text x="1192" y="692" font-size="16" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">(1/2 &#215; 30) + (1/2 &#215; 30) = 30</tspan></text>
+<text x="1192" y="738" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Similarly for <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">BMI</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">:  30</tspan></text>
+<rect x="1077" y="760" width="230" height="70" rx="9" fill="#f5f5f5" stroke="#999" stroke-width="1.2" stroke-dasharray="5 4"/>
+<text x="1192" y="784" font-size="13.5" font-weight="700" text-anchor="middle" fill="#222222" >Change in Leaf 2 contribution:</text>
+<text x="1192" y="810" font-size="16" font-weight="400" text-anchor="middle" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">0 &#8594; 60 = 30 (</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Age</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">) + 30 (</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">BMI</tspan><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif">)</tspan></text>
+</g>
+<g id="panel5" inkscape:label="5 Repeat for all leaves and all features">
+<rect x="1361" y="14" width="280" height="832" rx="14" fill="#fff" stroke="#666" stroke-width="1.4"/>
+<circle cx="1388" cy="50" r="16.5" fill="#1a1a1a"/>
+<text x="1388" y="56.5" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" >5</text>
+<text x="1521.0" y="56" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >Repeat for all leaves</text>
+<text x="1521.0" y="82" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >and all features</text>
+<rect x="1437" y="100" width="58" height="122" rx="8" fill="#dcdcdc" stroke="none" stroke-width="1.2"/>
+<text x="1405" y="128" font-size="13" font-weight="600" text-anchor="middle" fill="#222222" >Leaf 1</text>
+<line x1="1405" y1="156" x2="1391" y2="182" stroke="#666" stroke-width="1.5"/>
+<line x1="1405" y1="156" x2="1419" y2="182" stroke="#666" stroke-width="1.5"/>
+<circle cx="1405" cy="156" r="5" fill="#444"/>
+<circle cx="1391" cy="182" r="8" fill="#555" stroke="#444" stroke-width="1"/>
+<circle cx="1419" cy="182" r="6" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<text x="1405" y="214" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >20</text>
+<text x="1466" y="128" font-size="13" font-weight="700" text-anchor="middle" fill="#222222" >Leaf 2</text>
+<line x1="1466" y1="156" x2="1452" y2="182" stroke="#666" stroke-width="1.5"/>
+<line x1="1466" y1="156" x2="1480" y2="182" stroke="#666" stroke-width="1.5"/>
+<circle cx="1466" cy="156" r="5" fill="#444"/>
+<circle cx="1452" cy="182" r="6" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<circle cx="1480" cy="182" r="8" fill="#555" stroke="#444" stroke-width="1"/>
+<text x="1466" y="214" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >60</text>
+<text x="1527" y="128" font-size="13" font-weight="600" text-anchor="middle" fill="#222222" >Leaf 3</text>
+<line x1="1527" y1="156" x2="1513" y2="182" stroke="#666" stroke-width="1.5"/>
+<line x1="1527" y1="156" x2="1541" y2="182" stroke="#666" stroke-width="1.5"/>
+<circle cx="1527" cy="156" r="5" fill="#444"/>
+<circle cx="1513" cy="182" r="8" fill="#555" stroke="#444" stroke-width="1"/>
+<circle cx="1541" cy="182" r="6" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<text x="1527" y="214" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >40</text>
+<text x="1588" y="128" font-size="13" font-weight="600" text-anchor="middle" fill="#222222" >Leaf 4</text>
+<line x1="1588" y1="156" x2="1574" y2="182" stroke="#666" stroke-width="1.5"/>
+<line x1="1588" y1="156" x2="1602" y2="182" stroke="#666" stroke-width="1.5"/>
+<circle cx="1588" cy="156" r="5" fill="#444"/>
+<circle cx="1574" cy="182" r="6" fill="#fff" stroke="#777" stroke-width="1.3"/>
+<circle cx="1602" cy="182" r="8" fill="#555" stroke="#444" stroke-width="1"/>
+<text x="1588" y="214" font-size="14.5" font-weight="400" text-anchor="middle" fill="#222222" >80</text>
+<circle cx="1387" cy="285" r="12" fill="#fff" stroke="#777" stroke-width="2.6"/>
+<line x1="1396" y1="294" x2="1408" y2="306" stroke="#777" stroke-width="3.6"/>
+<text x="1420" y="262" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >For every leaf, TreeSHAP</text>
+<text x="1420" y="282" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >looks at how its contribution</text>
+<text x="1420" y="302" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >changes as features</text>
+<text x="1420" y="322" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >become available.</text>
+<path d="M1491 346 h10 v10 h6 l-11 11 -11 -11 h6 z" fill="#1a1a1a"/>
+<circle cx="1389" cy="423" r="20" fill="#d6d6d6" stroke="#888" stroke-width="1.2"/>
+<path d="M1389 423 L1389 403 A20 20 0 0 1 1407 432 z" fill="#8c8c8c" stroke="#888" stroke-width="1.2"/>
+<text x="1420" y="388" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >These changes are</text>
+<text x="1420" y="408" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >attributed to features</text>
+<text x="1420" y="428" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >using the Shapley idea</text>
+<text x="1420" y="448" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >(over all orderings of the</text>
+<text x="1420" y="468" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >features on the leaf's path).</text>
+<path d="M1491 502 h10 v10 h6 l-11 11 -11 -11 h6 z" fill="#1a1a1a"/>
+<rect x="1368" y="554" width="42" height="7" fill="#bdbdbd" stroke="#888" stroke-width="0.6"/>
+<rect x="1368" y="563" width="30" height="7" fill="#8c8c8c" stroke="#888" stroke-width="0.6"/>
+<rect x="1368" y="572" width="42" height="7" fill="#d4d4d4" stroke="#888" stroke-width="0.6"/>
+<rect x="1368" y="581" width="36" height="7" fill="#a5a5a5" stroke="#888" stroke-width="0.6"/>
+<rect x="1368" y="590" width="42" height="7" fill="#c8c8c8" stroke="#888" stroke-width="0.6"/>
+<text x="1420" y="548" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >Add up the contributions</text>
+<text x="1420" y="568" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >from all leaves to get the</text>
+<text x="1420" y="588" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >final SHAP value for</text>
+<text x="1420" y="608" font-size="13.5" font-weight="400" text-anchor="start" fill="#222222" >each feature.</text>
+<text x="1501" y="656" font-size="14" font-weight="700" text-anchor="middle" fill="#222222" >Result for our sample:</text>
+<rect x="1381" y="668" width="240" height="122" fill="#fff"/>
+<rect x="1381" y="668" width="240" height="26" fill="#efefef"/>
+<rect x="1381" y="668" width="240" height="122" rx="0" fill="none" stroke="#888" stroke-width="1.1"/>
+<line x1="1381" y1="694" x2="1621" y2="694" stroke="#888" stroke-width="1.1"/>
+<line x1="1381" y1="718" x2="1621" y2="718" stroke="#888" stroke-width="1.1"/>
+<line x1="1381" y1="742" x2="1621" y2="742" stroke="#888" stroke-width="1.1"/>
+<line x1="1381" y1="766" x2="1621" y2="766" stroke="#888" stroke-width="1.1"/>
+<line x1="1470" y1="668" x2="1470" y2="790" stroke="#888" stroke-width="1.1"/>
+<text x="1425" y="686" font-size="13" font-weight="600" text-anchor="middle" fill="#222222" >Feature</text>
+<text x="1545" y="686" font-size="13" font-weight="600" text-anchor="middle" fill="#222222" >SHAP value</text>
+<text x="1389" y="711" font-size="13" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Age</tspan></text>
+<text x="1545" y="711" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >0</text>
+<text x="1389" y="735" font-size="13" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">BMI</tspan></text>
+<text x="1545" y="735" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >+20</text>
+<text x="1389" y="759" font-size="13" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Income</tspan></text>
+<text x="1545" y="759" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >&#8722;10</text>
+<text x="1389" y="783" font-size="13" font-weight="400" text-anchor="start" fill="#222222" ><tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">Smoke</tspan></text>
+<text x="1545" y="783" font-size="13.5" font-weight="400" text-anchor="middle" fill="#222222" >0  (never on a path)</text>
+<rect x="1381" y="794" width="240" height="40" rx="7" fill="#f1f1f1" stroke="#bbb" stroke-width="1.1"/>
+<text x="1501" y="811" font-size="13.5" font-weight="600" text-anchor="middle" fill="#222222" >50 + (0 + 20 &#8722; 10 + 0) = 60</text>
+<text x="1501" y="827" font-size="12" font-weight="400" text-anchor="middle" fill="#666666" >baseline + sum = prediction</text>
+</g>
+<g id="panel6" inkscape:label="6 From one tree to a Random Forest">
+<rect x="1675" y="14" width="240" height="832" rx="14" fill="#fff" stroke="#666" stroke-width="1.4"/>
+<circle cx="1702" cy="50" r="16.5" fill="#1a1a1a"/>
+<text x="1702" y="56.5" font-size="18" font-weight="700" text-anchor="middle" fill="#fff" >6</text>
+<text x="1815.0" y="56" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >From one tree to a</text>
+<text x="1815.0" y="82" font-size="16.5" font-weight="700" text-anchor="middle" fill="#222222" >Random Forest</text>
+<text x="1715" y="148" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Tree 1</text>
+<text x="1780" y="148" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Tree 2</text>
+<text x="1874" y="148" font-size="13" font-weight="400" text-anchor="middle" fill="#222222" >Tree <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">T</tspan></text>
+<text x="1827" y="198" font-size="20" font-weight="400" text-anchor="middle" fill="#222222" >&#8230;</text>
+<line x1="1715" y1="170" x2="1700" y2="190" stroke="#777" stroke-width="1.1"/>
+<line x1="1715" y1="170" x2="1730" y2="190" stroke="#777" stroke-width="1.1"/>
+<line x1="1700" y1="190" x2="1689" y2="210" stroke="#777" stroke-width="1.1"/>
+<line x1="1700" y1="190" x2="1707" y2="210" stroke="#777" stroke-width="1.1"/>
+<line x1="1730" y1="190" x2="1723" y2="210" stroke="#777" stroke-width="1.1"/>
+<line x1="1730" y1="190" x2="1741" y2="210" stroke="#777" stroke-width="1.1"/>
+<circle cx="1715" cy="170" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1700" cy="190" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1730" cy="190" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1689" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1707" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1723" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1741" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<line x1="1780" y1="170" x2="1765" y2="190" stroke="#777" stroke-width="1.1"/>
+<line x1="1780" y1="170" x2="1795" y2="190" stroke="#777" stroke-width="1.1"/>
+<line x1="1765" y1="190" x2="1754" y2="210" stroke="#777" stroke-width="1.1"/>
+<line x1="1765" y1="190" x2="1772" y2="210" stroke="#777" stroke-width="1.1"/>
+<line x1="1795" y1="190" x2="1788" y2="210" stroke="#777" stroke-width="1.1"/>
+<line x1="1795" y1="190" x2="1806" y2="210" stroke="#777" stroke-width="1.1"/>
+<circle cx="1780" cy="170" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1765" cy="190" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1795" cy="190" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1754" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1772" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1788" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1806" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<line x1="1874" y1="170" x2="1859" y2="190" stroke="#777" stroke-width="1.1"/>
+<line x1="1874" y1="170" x2="1889" y2="190" stroke="#777" stroke-width="1.1"/>
+<line x1="1859" y1="190" x2="1848" y2="210" stroke="#777" stroke-width="1.1"/>
+<line x1="1859" y1="190" x2="1866" y2="210" stroke="#777" stroke-width="1.1"/>
+<line x1="1889" y1="190" x2="1882" y2="210" stroke="#777" stroke-width="1.1"/>
+<line x1="1889" y1="190" x2="1900" y2="210" stroke="#777" stroke-width="1.1"/>
+<circle cx="1874" cy="170" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1859" cy="190" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1889" cy="190" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1848" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1866" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1882" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<circle cx="1900" cy="210" r="4.5" fill="#c4c4c4" stroke="#777" stroke-width="1"/>
+<rect x="1692" y="256" width="10" height="44" fill="#bdbdbd" stroke="#777" stroke-width="0.8"/>
+<rect x="1704" y="272" width="10" height="28" fill="#8e8e8e" stroke="#777" stroke-width="0.8"/>
+<rect x="1716" y="284" width="10" height="16" fill="#bdbdbd" stroke="#777" stroke-width="0.8"/>
+<rect x="1728" y="286" width="10" height="14" fill="#a2a2a2" stroke="#777" stroke-width="0.8"/>
+<line x1="1688" y1="300" x2="1742" y2="300" stroke="#777" stroke-width="0.9"/>
+<rect x="1757" y="264" width="10" height="36" fill="#bdbdbd" stroke="#777" stroke-width="0.8"/>
+<rect x="1769" y="254" width="10" height="46" fill="#8e8e8e" stroke="#777" stroke-width="0.8"/>
+<rect x="1781" y="278" width="10" height="22" fill="#bdbdbd" stroke="#777" stroke-width="0.8"/>
+<rect x="1793" y="286" width="10" height="14" fill="#a2a2a2" stroke="#777" stroke-width="0.8"/>
+<line x1="1753" y1="300" x2="1807" y2="300" stroke="#777" stroke-width="0.9"/>
+<rect x="1851" y="256" width="10" height="44" fill="#bdbdbd" stroke="#777" stroke-width="0.8"/>
+<rect x="1863" y="278" width="10" height="22" fill="#8e8e8e" stroke="#777" stroke-width="0.8"/>
+<rect x="1875" y="264" width="10" height="36" fill="#bdbdbd" stroke="#777" stroke-width="0.8"/>
+<rect x="1887" y="284" width="10" height="16" fill="#a2a2a2" stroke="#777" stroke-width="0.8"/>
+<line x1="1847" y1="300" x2="1901" y2="300" stroke="#777" stroke-width="0.9"/>
+<line x1="1690" y1="345" x2="1900" y2="345" stroke="#999" stroke-width="1.1"/>
+<text x="1795" y="386" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >Average the SHAP values</text>
+<text x="1795" y="407" font-size="14" font-weight="400" text-anchor="middle" fill="#222222" >over all trees.</text>
+<rect x="1712" y="524" width="13" height="36" fill="#bdbdbd" stroke="#777" stroke-width="0.9"/>
+<rect x="1727" y="494" width="13" height="66" fill="#8e8e8e" stroke="#777" stroke-width="0.9"/>
+<rect x="1744" y="464" width="13" height="96" fill="#666666" stroke="#777" stroke-width="0.9"/>
+<rect x="1761" y="512" width="13" height="48" fill="#a8a8a8" stroke="#777" stroke-width="0.9"/>
+<rect x="1816" y="500" width="13" height="60" fill="#bdbdbd" stroke="#777" stroke-width="0.9"/>
+<rect x="1833" y="522" width="13" height="38" fill="#8e8e8e" stroke="#777" stroke-width="0.9"/>
+<rect x="1866" y="526" width="13" height="34" fill="#bdbdbd" stroke="#777" stroke-width="0.9"/>
+<line x1="1698" y1="560" x2="1892" y2="560" stroke="#777" stroke-width="1.1"/>
+<text x="1795" y="582" font-size="12" font-weight="400" text-anchor="middle" fill="#666666" >averaged SHAP value per feature</text>
+<rect x="1690" y="612" width="210" height="170" rx="10" fill="#f1f1f1" stroke="#bbb" stroke-width="1.2"/>
+<text x="1706" y="644" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >The averaged SHAP values</text>
+<text x="1706" y="665" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >still sum up to:</text>
+<text x="1706" y="704" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >baseline + sum of SHAP</text>
+<text x="1706" y="727" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >values = forest prediction</text>
+<text x="1706" y="750" font-size="14" font-weight="400" text-anchor="start" fill="#222222" >for <tspan font-family="'Times New Roman', 'Liberation Serif', 'STIX Two Text', serif" font-style="italic">x</tspan>.</text>
+</g>
+<g id="arrows" inkscape:label="arrows between panels">
+<path d="M289 426 h13 v-9 l14 13 -14 13 v-9 h-13 z" fill="#1a1a1a"/>
+<path d="M633 426 h13 v-9 l14 13 -14 13 v-9 h-13 z" fill="#1a1a1a"/>
+<path d="M1027 426 h13 v-9 l14 13 -14 13 v-9 h-13 z" fill="#1a1a1a"/>
+<path d="M1329 426 h13 v-9 l14 13 -14 13 v-9 h-13 z" fill="#1a1a1a"/>
+<path d="M1645 426 h13 v-9 l14 13 -14 13 v-9 h-13 z" fill="#1a1a1a"/>
+</g>
+<text x="965" y="870" font-size="12.5" font-weight="400" text-anchor="middle" fill="#666666" >Interventional TreeSHAP: values of unknown features are taken from background samples (the default path-dependent variant uses training-data node counts instead).</text>
+<metadata><c2pa:manifest>AAAWgmp1bWIAAAAeanVtZGMycGEAEQAQgAAAqgA4m3EDYzJwYQAAABZcanVtYgAAAEdqdW1kYzJtYQARABCAAACqADibcQN1cm46YzJwYTo2MmQzNjhlNC0wMjM3LTQxZGUtOGI4Yy05OWI1NTRiZjQ4YWQAAAADl2p1bWIAAAApanVtZGMyYXMAEQAQgAAAqgA4m3EDYzJwYS5hc3NlcnRpb25zAAAAALxqdW1iAAAARGp1bWRjYm9yABEAEIAAAKoAOJtxE2MycGEuaW5ncmVkaWVudC52MwAAAAAYYzJzaIPQD1DbH2AGI2hUf7Nk9uMAAABwY2JvcqNpZGM6Zm9ybWF0bWltYWdlL3N2Zyt4bWxqaW5zdGFuY2VJRHgseG1wOmlpZDpjZjE3ZDY3Zi1kMGIzLTQ4N2YtODJiMS1jYzdhN2MxYjYwOTdscmVsYXRpb25zaGlwaHBhcmVudE9mAAAB4mp1bWIAAABBanVtZGNib3IAEQAQgAAAqgA4m3ETYzJwYS5hY3Rpb25zLnYyAAAAABhjMnNo5cxAF49XI5oUOBPosh8q6QAAAZljYm9yomdhY3Rpb25zgqJmYWN0aW9ua2MycGEub3BlbmVkanBhcmFtZXRlcnOha2luZ3JlZGllbnRzgaJjdXJseC1zZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmluZ3JlZGllbnQudjNkaGFzaFggL2FpOxIqIlayTYQCvlWlTbET6BLIHTWwKvFmXI+zODCkZmFjdGlvbngdY29tLmFudGhyb3BpYy5jbGF1ZGUucHJvdmlkZWRqcGFyYW1ldGVyc6F4H2NvbS5hbnRocm9waWMub3JpZ2luLWNvbmZpZGVuY2VndW5rbm93bmtkZXNjcmlwdGlvbnhmQ2xhdWRlIHByb3ZpZGVkIHRoaXMgZmlsZSBhdCB0aGUgcmVxdWVzdCBvZiBhIHVzZXIgYW5kIG1heSBoYXZlIGNyZWF0ZWQgb3IgbW9kaWZpZWQgdGhlIGZpbGUgY29udGVudHMubXNvZnR3YXJlQWdlbnShZG5hbWVmQ2xhdWRlcmFsbEFjdGlvbnNJbmNsdWRlZPUAAADIanVtYgAAAEBqdW1kY2JvcgARABCAAACqADibcRNjMnBhLmhhc2guZGF0YQAAAAAYYzJzaObxX1uM+7I5tsOTFs2QYAEAAACAY2JvcqVjYWxnZnNoYTI1NmNwYWRMAAAAAAAAAAAAAAAAZGhhc2hYIBdIti3/AeGw3wyAerpCzgLJX16xpVgvr+IHGEvJu7a5ZG5hbWVuanVtYmYgbWFuaWZlc3RqZXhjbHVzaW9uc4GiZXN0YXJ0Gc97Zmxlbmd0aBkeBAAAAj5qdW1iAAAAJ2p1bWRjMmNsABEAEIAAAKoAOJtxA2MycGEuY2xhaW0udjIAAAACD2Nib3KlY2FsZ2ZzaGEyNTZpc2lnbmF0dXJleE1zZWxmI2p1bWJmPS9jMnBhL3VybjpjMnBhOjYyZDM2OGU0LTAyMzctNDFkZS04YjhjLTk5YjU1NGJmNDhhZC9jMnBhLnNpZ25hdHVyZWppbnN0YW5jZUlEeCx4bXA6aWlkOjE5YjM2YzQ2LWE2YzEtNDI2NC04YjgzLTBjNTM3YTViMmI3NHJjcmVhdGVkX2Fzc2VydGlvbnODomN1cmx4LXNlbGYjanVtYmY9YzJwYS5hc3NlcnRpb25zL2MycGEuaW5ncmVkaWVudC52M2RoYXNoWCAvYWk7EioiVrJNhAK+VaVNsRPoEsgdNbAq8WZcj7M4MKJjdXJseCpzZWxmI2p1bWJmPWMycGEuYXNzZXJ0aW9ucy9jMnBhLmFjdGlvbnMudjJkaGFzaFgg8whdOutSfvFi4Dbwri27yjkQOFT9r/JepNKdsW75uoSiY3VybHgpc2VsZiNqdW1iZj1jMnBhLmFzc2VydGlvbnMvYzJwYS5oYXNoLmRhdGFkaGFzaFgg9RiNjudkLwBra8LCyRLgXynhC523wCneFL2QmtkinGd0Y2xhaW1fZ2VuZXJhdG9yX2luZm+jZG5hbWVvQW50aHJvcGljIEZpbGVzZ3ZlcnNpb25lMS4wLjBrc3BlY1ZlcnNpb25lMi40LjAAABA4anVtYgAAAChqdW1kYzJjcwARABCAAACqADibcQNjMnBhLnNpZ25hdHVyZQAAABAIY2JvctKEWQISogEmGCFZAgowggIGMIIBjaADAgECAhRA5aAK7sI50L64g/oGQgU9Z1UTADAKBggqhkjOPQQDAzBJMRcwFQYDVQQKEw5BbnRocm9waWMsIFBCQzEuMCwGA1UEAxMlQW50aHJvcGljIENvbnRlbnQgQ3JlZGVudGlhbHMgUm9vdCBDQTAeFw0yNjA4MDcxODQzNTZaFw0yODA4MDYxOTQzNTZaMEQxFzAVBgNVBAoTDkFudGhyb3BpYywgUEJDMSkwJwYDVQQDEyBBbnRocm9waWMgQ2xhdWRlIENvbnRlbnQgU2lnbmluZzBZMBMGByqGSM49AgEGCCqGSM49AwEHA0IABJh6CmvLUBgFFNU0vUKlOVtE6djd17L5SuwX0LemFisBM3dkd/3cyjxFA3Qo5S46fX0/ihY0VZ7mfb9KF703t5OjWDBWMA4GA1UdDwEB/wQEAwIHgDAVBgNVHSUEDjAMBgorBgEEAYPoXgIBMAwGA1UdEwEB/wQCMAAwHwYDVR0jBBgwFoAUzlHiBIFOZFsj+OPEz5o+nMHXXMIwCgYIKoZIzj0EAwMDZwAwZAIwMXMdFJ4BetLLVY7ORuE9noqbbAZOZn/aArXyTwFAZfKrPzxF2vPoJNf1+UCdg1XGAjBwX1zd9WGqYkqmL5SFqw1QySjr1zJfpJM9+1rdDwSPLMOPOjKuiXjoU/pUUeG9RwmhY3BhZFkNngAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAPZYQJrVqitVrSbt+xUGT96Q5HleYsTGn8juq4sPQ0FGI6KcMkrFs8LwInaduDXMqo4xwuHcMbv+zn8dkzr6ZUitubc=</c2pa:manifest></metadata></svg>

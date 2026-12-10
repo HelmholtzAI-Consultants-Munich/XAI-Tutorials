@@ -140,7 +140,7 @@ The weighting gives greater importance to very small and very large coalitions, 
 
 KernelExplainer can therefore approximate SHAP values without explicitly evaluating every possible coalition. However, it still requires repeated evaluations of the original model and can become computationally expensive when the number of features is large.
 
-.. figure:: ../_figures/shap_kernelshap_overview.png
+.. figure:: ../_figures/shap_kernelshap_overview.svg
    :alt: Overview of the KernelSHAP algorithm.
    :align: center
    :width: 95%
@@ -386,7 +386,7 @@ The central difference between KernelExplainer and PartitionExplainer is therefo
 
 PartitionExplainer should therefore not be viewed simply as a faster alternative to KernelExplainer. The hierarchy changes the attribution game, so the two explainers can produce different feature contributions even for the same model prediction.
 
-.. figure:: ../_figures/shap_partitionshap_overview.png
+.. figure:: ../_figures/shap_partitionshap_overview.svg
    :alt: Overview of the PartitionExplainer algorithm.
    :align: center
    :width: 95%
@@ -617,7 +617,7 @@ enumeration using **dynamic programming**. While traversing the tree, it stores 
 reaches a leaf, this information is used to calculate the corresponding Shapley-weighted feature contributions. Thus, TreeSHAP computes the same type of marginal contributions without explicitly constructing and
 evaluating every feature coalition.
 
-.. figure:: ../_figures/shap_treeshap_overview.png
+.. figure:: ../_figures/shap_treeshap_overview.svg
    :alt: Overview of the TreeSHAP algorithm.
    :align: center
    :width: 95%
