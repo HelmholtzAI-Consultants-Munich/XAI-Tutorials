@@ -625,9 +625,265 @@ evaluating every feature coalition.
    **Overview of TreeSHAP.** TreeSHAP exploits the structure of tree-based models to efficiently account for features being present or missing and compute their Shapley-based contributions without explicitly evaluating every feature coalition.
 
 GradientExplainer
--------------------
+-----------------
 
-Many models, including several neural networks, are gradient-based. Gradient-based explanation methods leverage the ability to compute gradients of the loss function with respect to the model input features to explain model predictions. By analyzing how the model's output changes in response to variations in the input features, these methods provide insights into the factors driving model decisions: if a pixel is relevant, a small change in it has a big impact on the output, therefore the gradient is high.
+**GradientExplainer** is a model-specific method for **differentiable models**, such as neural networks implemented in PyTorch or TensorFlow/Keras. Instead of evaluating the model on many masked feature coalitions, it uses the **gradients of the model output with respect to the input features** to approximate SHAP values. The method implemented in SHAP is called **Expected Gradients** (`Erion et al. 2021 <https://doi.org/10.1038/s42256-021-00343-w>`__) and is an extension of **Integrated Gradients** (`Sundararajan et al. 2017 <https://doi.org/10.48550/arXiv.1703.01365>`__).
 
-The gradients can be used to approximate the Shapley values and GradientExplainer allows us to do this estimation in a fast and efficient way. There’s a connection between the gradient estimator used in GradientExplainer and an explainability method called **Integrated Gradients** ([Sundararajan et al. 2017](https://doi.org/10.48550/arXiv.1703.01365)). Integrated Gradients is a feature attribution gradient-based method that computes the integral of the gradients on a path which is a straight line from a baseline (e.g. black image) to the input. The difference between Integrated Gradients and SHAP values is that Integrated Gradients use a single reference point, while Shapley values utilize a background dataset. We will not go into the details here, but rather focus on interpreting the results. To know more about how the SHAP class shap.GradientExplainer() approximates the Shapley values, we recommend reading the SHAP documentation and the "Interpreting Machine Learning Models With SHAP" book ([Molnar 2022](https://leanpub.com/shap)). 
+Gradients are attractive for explanations because they can be computed very efficiently. A single backward pass through the network gives the partial derivative of the output with respect to every input feature at once, regardless of whether the input has ten features or tens of thousands of pixels. To understand how GradientExplainer turns these gradients into SHAP-like attributions, we build the method up in three steps: plain gradients, Integrated Gradients, and Expected Gradients.
 
+Why Gradients Alone Are Not Enough
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The gradient
+
+.. math::
+
+   \frac{\partial f(x)}{\partial x_i}
+
+describes how strongly the model output :math:`f(x)` would change if feature :math:`i` were changed by a very small amount. If a pixel is relevant, a small change in it has a large effect on the output, so its gradient is high. This makes gradients a natural measure of **local sensitivity**.
+
+However, a gradient on its own is not a feature attribution in the SHAP sense:
+
+* It only describes the model **in the immediate neighborhood of** :math:`x`. It does not tell us how much the feature contributed to moving the output from a baseline to the prediction.
+* Gradients do not add up to anything meaningful. In general, :math:`\sum_i \partial f(x)/\partial x_i` has no relation to :math:`f(x) - v_x(\emptyset)`.
+* Neural networks often **saturate**. Once a feature has pushed a neuron into a flat region (for example, a sigmoid close to 1), the gradient becomes almost zero, even though the feature was responsible for reaching that region in the first place.
+
+What we need is a way to collect gradient information along the **whole way from the baseline to the input**, not only at the input itself.
+
+From Gradients to Integrated Gradients
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+**Integrated Gradients** solves this by choosing a single **reference input** :math:`x'` (for example, a black image) and following the straight line from :math:`x'` to the input :math:`x`:
+
+.. math::
+
+   z(\alpha) = x' + \alpha\,(x - x'), \qquad \alpha \in [0,1].
+
+At :math:`\alpha=0` we are at the reference, and at :math:`\alpha=1` we have reached the input. Along this path, the gradients are accumulated and scaled by how far each feature actually moves:
+
+.. math::
+
+   \text{IG}_i(x; x')
+   =
+   (x_i - x'_i)
+   \int_0^1
+   \frac{\partial f\big(x' + \alpha\,(x - x')\big)}{\partial x_i}
+   \,d\alpha .
+
+Because the integral runs along a path from :math:`x'` to :math:`x`, the fundamental theorem of calculus (for line integrals) guarantees that the attributions add up to the change in the model output:
+
+.. math::
+
+   \sum_i \text{IG}_i(x; x') = f(x) - f(x').
+
+This is the same type of additive decomposition we know from SHAP, but with the output of a **single reference input** :math:`f(x')` in place of the baseline :math:`v_x(\emptyset)`. In game-theoretic terms, Integrated Gradients corresponds to the **Aumann-Shapley value**, an extension of the Shapley value to games with infinitely many, continuously divisible players.
+
+Integrated Gradients has an important limitation: everything depends on the **one reference** :math:`x'`. If the reference is a black image, every pixel of the input that is also black has :math:`x_i - x'_i = 0` and therefore receives an attribution of exactly zero, regardless of how important dark pixels are for the model. A different reference image can lead to a noticeably different explanation.
+
+From Integrated Gradients to Expected Gradients
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+SHAP explainers do not explain a prediction relative to one reference point, but relative to a **background dataset** :math:`D`. The baseline is the average model output over this background data, exactly as we saw for TreeExplainer:
+
+.. math::
+
+   v_x(\emptyset) = \mathbb{E}_{x' \sim D}\big[f(x')\big].
+
+**Expected Gradients** makes Integrated Gradients consistent with this view. Instead of integrating from one reference, it uses **every background sample as a reference** and averages the resulting Integrated Gradients:
+
+.. math::
+
+   \begin{aligned}
+   \phi_i(x)
+   &=
+   \mathbb{E}_{x' \sim D}\big[\text{IG}_i(x; x')\big] \\
+   &=
+   \mathbb{E}_{x' \sim D,\ \alpha \sim U(0,1)}
+   \left[
+   (x_i - x'_i)\,
+   \frac{\partial f\big(x' + \alpha\,(x - x')\big)}{\partial x_i}
+   \right].
+   \end{aligned}
+
+In the second form, the integral over :math:`\alpha` has been rewritten as an expectation over a uniformly distributed :math:`\alpha \in [0,1]`. The attribution is therefore a **single expectation** over two random quantities: the background sample :math:`x'` and the position :math:`\alpha` on the path between :math:`x'` and :math:`x`.
+
+Since every Integrated Gradients term satisfies completeness, so does their average:
+
+.. math::
+
+   \sum_i \phi_i(x)
+   =
+   f(x) - \mathbb{E}_{x' \sim D}\big[f(x')\big]
+   =
+   f(x) - v_x(\emptyset).
+
+This gives us back the familiar SHAP decomposition :math:`f(x) = v_x(\emptyset) + \sum_i \phi_i(x)`. The background data now plays the same role as for the other SHAP explainers: it defines the reference against which the prediction is explained, and changing it changes the question the explanation answers.
+
+How GradientExplainer Computes the Attributions
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+The expectation above cannot be computed exactly for a neural network, so GradientExplainer estimates it by **Monte Carlo sampling**. For each sample :math:`x` we want to explain, it repeats the following steps :math:`K` times, where :math:`K` is set with the ``nsamples`` argument (default 200):
+
+#. **Sample a reference.** Draw a background sample :math:`x'^{(k)}` at random from the background data.
+#. **Sample a point on the path.** Draw an interpolation factor :math:`\alpha^{(k)}` uniformly from :math:`[0,1]`.
+#. **Optionally smooth the input.** If ``local_smoothing`` is larger than 0, add Gaussian noise to the input: :math:`\tilde{x}^{(k)} = x + \varepsilon^{(k)}` with :math:`\varepsilon^{(k)} \sim \mathcal{N}(0, \sigma^2 I)`. Otherwise, :math:`\tilde{x}^{(k)} = x`.
+#. **Build the interpolated input.** :math:`z^{(k)} = \alpha^{(k)}\,\tilde{x}^{(k)} + \big(1-\alpha^{(k)}\big)\,x'^{(k)}`.
+#. **Compute the gradient** of the explained model output at :math:`z^{(k)}` with one backward pass. The interpolated inputs are processed in batches (``batch_size``, default 50).
+#. **Scale the gradient** element-wise by the distance between input and reference, :math:`\tilde{x}^{(k)} - x'^{(k)}`.
+
+The SHAP value estimate is the average over all :math:`K` samples:
+
+.. math::
+
+   \hat{\phi}_i(x)
+   =
+   \frac{1}{K}\sum_{k=1}^{K}
+   \big(\tilde{x}^{(k)}_i - x'^{(k)}_i\big)\,
+   \frac{\partial f\big(z^{(k)}\big)}{\partial z_i}.
+
+Note that the reference and the interpolation point are sampled **together**. With ``nsamples=200``, GradientExplainer evaluates 200 gradients in total, not 200 interpolation steps for every background sample. This is what makes the method fast, but it also means that the result is a **random estimate**. The completeness property holds for the expectation, while an individual estimate only adds up to :math:`f(x) - v_x(\emptyset)` approximately. The estimate becomes more stable as ``nsamples`` grows, and ``rseed`` fixes the random draws to make results reproducible. With ``return_variances=True``, ``shap_values`` additionally returns an estimate of the sampling uncertainty of each attribution.
+
+A Small Example
+^^^^^^^^^^^^^^^
+
+To see the steps in action, consider a model with two features that consists of a single neuron with a ReLU activation:
+
+.. math::
+
+   f(x_1, x_2) = \max(0,\ x_1 + 2x_2 - 1).
+
+We want to explain the input :math:`x = (1, 1)`, for which :math:`f(x) = 2`. To keep the calculation small, the background data contains a single sample :math:`x' = (0, 0)` with :math:`f(x') = 0`. The baseline is therefore :math:`v_x(\emptyset) = 0`, and the attributions have to explain :math:`2 - 0 = 2`.
+
+On the path from :math:`x'` to :math:`x`, the interpolated input is :math:`z(\alpha) = (\alpha, \alpha)` and the model output is :math:`\max(0,\ 3\alpha - 1)`. The neuron is inactive for :math:`\alpha < \frac{1}{3}`, where both gradients are 0. For :math:`\alpha > \frac{1}{3}`, the gradient is :math:`(1, 2)`. Suppose GradientExplainer draws four interpolation factors:
+
+.. list-table:: Sampled points on the path from :math:`x'=(0,0)` to :math:`x=(1,1)`
+   :header-rows: 1
+   :widths: 16 22 22 40
+
+   * - :math:`\alpha`
+     - :math:`z(\alpha)`
+     - Gradient at :math:`z`
+     - Gradient :math:`\times\ (x - x')`
+   * - 0.1
+     - :math:`(0.1,\ 0.1)`
+     - :math:`(0,\ 0)`
+     - :math:`(0,\ 0)`
+   * - 0.4
+     - :math:`(0.4,\ 0.4)`
+     - :math:`(1,\ 2)`
+     - :math:`(1,\ 2)`
+   * - 0.7
+     - :math:`(0.7,\ 0.7)`
+     - :math:`(1,\ 2)`
+     - :math:`(1,\ 2)`
+   * - 0.9
+     - :math:`(0.9,\ 0.9)`
+     - :math:`(1,\ 2)`
+     - :math:`(1,\ 2)`
+
+Averaging the last column gives the estimate :math:`\hat{\phi} = (0.75,\ 1.5)`, which adds up to 2.25 instead of 2. This is the sampling error described above. With many samples, the fraction of points with an active neuron approaches :math:`\frac{2}{3}`, and the estimate converges to the exact Expected Gradients values
+
+.. math::
+
+   \phi_1 = 1 \cdot \tfrac{2}{3} = \tfrac{2}{3},
+   \qquad
+   \phi_2 = 2 \cdot \tfrac{2}{3} = \tfrac{4}{3},
+   \qquad
+   \phi_1 + \phi_2 = 2 = f(x) - v_x(\emptyset).
+
+It is instructive to compare this with the exact Shapley values for the same input and background. The coalition values are :math:`v_x(\emptyset) = 0`, :math:`v_x(\{1\}) = f(1, 0) = 0`, :math:`v_x(\{2\}) = f(0, 1) = 1`, and :math:`v_x(\{1,2\}) = 2`, which gives
+
+.. math::
+
+   \phi_1^{\text{Shapley}} = \tfrac{1}{2}(0 - 0) + \tfrac{1}{2}(2 - 1) = 0.5,
+   \qquad
+   \phi_2^{\text{Shapley}} = \tfrac{1}{2}(1 - 0) + \tfrac{1}{2}(2 - 0) = 1.5.
+
+Both attributions explain the full difference of 2, but they distribute it differently. Expected Gradients only looks at the model along straight paths between the background samples and the input, while Shapley values compare coalitions in which features are switched on one at a time. For a **linear model** :math:`f(x) = w^\top x + b`, the gradient is constant and Expected Gradients gives :math:`\phi_i = w_i\,\big(x_i - \mathbb{E}_{x' \sim D}[x'_i]\big)`, which are exactly the SHAP values of a linear model with independent features. For non-linear models, the two can differ. This is why the overview table lists GradientExplainer as computing **expected-gradient SHAP approximations** rather than exact Shapley values.
+
+Local Smoothing
+^^^^^^^^^^^^^^^
+
+Gradients of deep networks, especially networks with ReLU activations, can change sharply between neighboring inputs. As a result, gradient-based attribution maps for images often look noisy. The ``local_smoothing`` argument applies the idea of **SmoothGrad** (`Smilkov et al. 2017 <https://doi.org/10.48550/arXiv.1706.03825>`__): before each gradient evaluation, Gaussian noise with standard deviation :math:`\sigma` = ``local_smoothing`` is added to the input being explained (step 3 above). Averaging gradients over a small neighborhood of :math:`x` smooths out these local fluctuations and often makes image attributions visually cleaner.
+
+The noise should be on the scale of the input features. For images normalized to :math:`[0,1]`, values such as 0.05 to 0.2 are a reasonable starting point. The default is 0, which means no smoothing. With smoothing enabled, the attributions describe the model in a small region around :math:`x` rather than at :math:`x` itself, so their sum no longer matches :math:`f(x) - v_x(\emptyset)` exactly.
+
+Explaining Hidden Layers
+^^^^^^^^^^^^^^^^^^^^^^^^
+
+Because GradientExplainer works with the gradients of the network, it can also assign attributions to the **inputs of an intermediate layer** instead of the raw input features. In PyTorch, this is done by passing a tuple ``(model, layer)``, for example ``(model, model.layer4)``. The resulting values then tell us which **feature maps** of that layer contribute to the prediction, which is useful for convolutional networks where individual pixels are less meaningful than the features the network has already extracted. The image analysis tutorial uses this option to explain the ``layer4`` block of a ResNet50.
+
+Using GradientExplainer in Practice
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+A minimal example for a trained PyTorch image classifier looks like this:
+
+.. code-block:: python
+
+   import shap
+   import torch
+
+   # Background data: a sample of training images, e.g. 100 images
+   background = train_images[:100]
+
+   # Create the explainer from the model and the background data
+   explainer = shap.GradientExplainer(model, background, local_smoothing=0)
+
+   # Estimate the SHAP values for the images we want to explain
+   shap_values = explainer.shap_values(images_to_explain, nsamples=200, rseed=0)
+
+   # GradientExplainer does not report the baseline, so we compute it
+   # as the average model output over the background data
+   with torch.no_grad():
+       baseline = model(background).mean(dim=0)
+
+For a model with several outputs, such as a classifier with 10 classes, ``shap_values`` has one attribution per input feature and per output class, with the classes in the last dimension. The argument ``ranked_outputs`` restricts the explanation to the top-ranked outputs, for example ``ranked_outputs=1`` to explain only the predicted class, and then also returns the indices of the explained classes. The same explainer works with TensorFlow/Keras models, where the input data is passed as NumPy arrays instead of tensors.
+
+When to Use GradientExplainer
+^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+
+GradientExplainer is a good choice when:
+
+* the model is **differentiable** and implemented in PyTorch or TensorFlow/Keras,
+* the input is **high-dimensional**, such as images, where coalition-based explainers would need a very large number of model evaluations,
+* we want explanations for many samples and gradients are cheap to compute on the available hardware, or
+* we want to explain the inputs of a **hidden layer** rather than the raw input features.
+
+Its limitations should be kept in mind when interpreting the results:
+
+* **It is not model-agnostic.** The model must be differentiable end to end. Tree ensembles or models with non-differentiable preprocessing steps cannot be explained this way.
+* **It approximates SHAP values.** Expected Gradients satisfies completeness, but for non-linear models its values can differ from exact Shapley values, as the example above shows.
+* **The result is a random estimate.** With too few samples, the attributions are noisy and do not add up exactly. Increasing ``nsamples`` and fixing ``rseed`` helps.
+* **The background data defines the explanation.** As for all SHAP explainers, a different background dataset changes the baseline and therefore the attributions.
+* **Interpolated inputs can be unrealistic.** The points on the path between a background sample and the input, for example a blend of two different images, may lie far from the data the model was trained on. The gradients at such points describe model behavior that never occurs on real data.
+* **Gradients can be noisy or saturated.** Local smoothing reduces noise, but it changes what is being explained slightly.
+
+GradientExplainer is closely related to **DeepExplainer**, which also explains differentiable deep learning models but propagates contributions through the network with a DeepLIFT-based approach instead of sampling gradients along paths.
+
+**References**
+
+* Erion, G., Janizek, J. D., Sturmfels, P., Lundberg, S. M. and Lee, S.-I. (2021).
+  `Improving performance of deep learning models with axiomatic attribution priors and expected gradients
+  <https://doi.org/10.1038/s42256-021-00343-w>`_.
+  *Nature Machine Intelligence*, 3, 620--631.
+
+* Sundararajan, M., Taly, A. and Yan, Q. (2017).
+  `Axiomatic Attribution for Deep Networks
+  <https://doi.org/10.48550/arXiv.1703.01365>`_.
+  *Proceedings of the 34th International Conference on Machine Learning*.
+
+* Smilkov, D., Thorat, N., Kim, B., Viégas, F. and Wattenberg, M. (2017).
+  `SmoothGrad: removing noise by adding noise
+  <https://doi.org/10.48550/arXiv.1706.03825>`_.
+  *arXiv preprint* arXiv:1706.03825.
+
+* SHAP documentation:
+  `GradientExplainer API
+  <https://shap.readthedocs.io/en/latest/generated/shap.GradientExplainer.html>`_
+  and
+  `GradientExplainer examples
+  <https://shap.readthedocs.io/en/latest/image_examples.html#image-classification>`_.
+
+* Molnar, C.
+  `Interpreting Machine Learning Models With SHAP
+  <https://leanpub.com/shap>`_.
